@@ -1,0 +1,2792 @@
+{
+  "RELEASE.json": {
+    "sha256": "4b6f238ac2c409790208fd47061c2e056c4411c53107233dfab881811630edbd"
+  },
+  "audio/01_tools_and_open_source/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f7d965817565ffdd1f4dd88e69977d8ea0e49b0b54f9132b4d3af95cdeb347e0",
+    "size_bytes": 319
+  },
+  "audio/01_tools_and_open_source/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "70f6d36ac243d79796c7ef4eac4e9ee00e4388d99efa024e8bfa45c83fb06a8c",
+    "size_bytes": 330
+  },
+  "audio/01_tools_and_open_source/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6f03f654d50a569f52db029a5cdd98ba45a331aafd6939ed06e9fc58a43249f9",
+    "size_bytes": 328
+  },
+  "audio/01_tools_and_open_source/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8c09d036bd6338771c0615fc4ecd212681f5c259abf0ef99d6dac4bee1e45a17",
+    "size_bytes": 332
+  },
+  "audio/01_tools_and_open_source/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c7c073a92dc3180209edf299391ebe9f0405a346e4f95185e29d56bb6853d537",
+    "size_bytes": 339
+  },
+  "audio/01_tools_and_open_source/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "09a8afb8314fe4e9026bcc21d502b70045b8f8053b7b43d25442dfe2ae1afc57",
+    "size_bytes": 326
+  },
+  "audio/01_tools_and_open_source/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c1d7041edbc05a77e637966732970272b6dfec4262a448f080074dbcd2e21022",
+    "size_bytes": 326
+  },
+  "audio/01_tools_and_open_source/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c613f5cbdf6c497e5f32f553f30d3e4193ab4ce53a6346f73fdd90bb6ad774eb",
+    "size_bytes": 326
+  },
+  "audio/01_tools_and_open_source/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b362d43a3ea13be50f62ca84b1971825ab0af9d8912adb62ed14c130a7c34201",
+    "size_bytes": 326
+  },
+  "audio/01_tools_and_open_source/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ba581c828536ee0839f7acb45b3c8efd08966a3565ab2fb02f5336417548181e",
+    "size_bytes": 326
+  },
+  "audio/01_tools_and_open_source/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "010e4a437093f0b49f20cfb13c8b75aa15ba4c0a07178a6e513c797ab1dd6eb0",
+    "size_bytes": 326
+  },
+  "audio/01_tools_and_open_source/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "de0bc3a0be018e23f50e0fc9b2cfd3d7b6fdc2e93dc3c9077b1b5ee52cb7619b",
+    "size_bytes": 326
+  },
+  "audio/01_tools_and_open_source/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e04394b334192b9146b3b386646d30e5e4883d0388e4990501b73d111bb9cf11",
+    "size_bytes": 326
+  },
+  "audio/01_tools_and_open_source/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7c0b0662f43f0fd55ea568c954b448108295d444cedb0d02b2ad8b0cd1ab521c",
+    "size_bytes": 326
+  },
+  "audio/01_tools_and_open_source/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4943fa8cc6f932b675ca7985a4869b5bda7e637d544ee6a48578838e47cbb4f6",
+    "size_bytes": 326
+  },
+  "audio/01_tools_and_open_source/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "321115691a68086991549c2f9824001b4111f621acba8566ea99fb0fcb818786",
+    "size_bytes": 331
+  },
+  "audio/01_tools_and_open_source/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f7633b29e3af3f2dc03768901a29eb58a7b72341a0c4ebd140852df236cbd9ac",
+    "size_bytes": 339
+  },
+  "audio/01_tools_and_open_source/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8fb1593a6d341850b3e6ee8d6c0d2d3bf02eb5cf70841491b7ea600e5a3db801",
+    "size_bytes": 339
+  },
+  "audio/01_tools_and_open_source/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f7689abee3221ce956991665d2e6d59012a44b829b2b703f25aaefc55bfe23aa",
+    "size_bytes": 339
+  },
+  "audio/01_tools_and_open_source/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d353060df46f718e1d0cff2a831341a29b506eb061a3d587ebedeaffb4bc62c2",
+    "size_bytes": 338
+  },
+  "audio/01_tools_and_open_source/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c5407228f1535a5ac9a4c2ebad098d0a26ce67cd5ae564ad6b7030ff8b212970",
+    "size_bytes": 311
+  },
+  "audio/01_tools_and_open_source/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "19876e0c347bc5f2e76506c39a978cebaa86404ec5e1ad753bcce4713985d446",
+    "size_bytes": 343
+  },
+  "audio/01_tools_and_open_source/telescopic_scripts/script_15min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9f5e821cd842c0a3087780498131a46d0a8f2f1365f049cb6b9e135c3a8b76b0",
+    "size_bytes": 343
+  },
+  "audio/01_tools_and_open_source/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "1828013dba0628dfeebe4215825ca7f36b5e0b7498603b4977fa37881d846f76",
+    "size_bytes": 343
+  },
+  "audio/01_tools_and_open_source/telescopic_scripts/script_5min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "266f055dec9d301ce0c2398ec523375a79e0b8f6eadab89c804153edead6260c",
+    "size_bytes": 340
+  },
+  "audio/02_genai_architectures/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "59f4e508056cd7a7927f8dd4f839f166fb951e3f84dc40fa507f95f28ee3f772",
+    "size_bytes": 317
+  },
+  "audio/02_genai_architectures/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "fc72f62445af6c6f0b285081ea7f5faaa02f211dcf819431e27085879276d161",
+    "size_bytes": 328
+  },
+  "audio/02_genai_architectures/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "1ae3da89f8843573e78d47b84671b725cb4e807796ca17c4f5401f74ed0487df",
+    "size_bytes": 325
+  },
+  "audio/02_genai_architectures/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "99da023681e4fbc5c440599cf29e07d649026235ac06eac0c8a81631ede96382",
+    "size_bytes": 329
+  },
+  "audio/02_genai_architectures/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8c17a680129fc8377df33af6157f0992ac8d4c703c0a3cf9e1a7b1ba181e3823",
+    "size_bytes": 337
+  },
+  "audio/02_genai_architectures/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6b2e804111aa40f958b3db3c1fb006841e1fc6e8529a46156c84f87657067f6f",
+    "size_bytes": 324
+  },
+  "audio/02_genai_architectures/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f030f039fb35f50421072a9984c7f26b656294764bd1cc39a2afedff04a7ef97",
+    "size_bytes": 324
+  },
+  "audio/02_genai_architectures/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "21fa357c0a2753bc21018e108edfb109d1ca4cee88885098337c7218936e18d7",
+    "size_bytes": 324
+  },
+  "audio/02_genai_architectures/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7d8b63210d13b1bc8ed6b0fb1cc524bd75ebb97ac80e85a251c975c56a93b798",
+    "size_bytes": 324
+  },
+  "audio/02_genai_architectures/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8c1c65accfcbe349ef9b9cbefacac541db353bd01f0cc7c4b9754652ed75faa7",
+    "size_bytes": 324
+  },
+  "audio/02_genai_architectures/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ad3274f2da388e47c25ba978e4ec4dd6a5efe2d71d6895f0ac533466a06d37f5",
+    "size_bytes": 324
+  },
+  "audio/02_genai_architectures/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c7e3622b6d2c53c9f4cb50347961163eb9ca45874fc066ce4fb735e091f4f241",
+    "size_bytes": 324
+  },
+  "audio/02_genai_architectures/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "94f02cd126256f1c2656b58c42c54f718945348a1f3214805db9bcf5fb23a9ea",
+    "size_bytes": 324
+  },
+  "audio/02_genai_architectures/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "57350da5d683e300e02f766e230fad2b1f1527228a86366095076b1a0bc4ed18",
+    "size_bytes": 324
+  },
+  "audio/02_genai_architectures/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "582ab53c2266e7f567f0aa3f98db9cce377f18d85746363499f9dd0e9485e236",
+    "size_bytes": 329
+  },
+  "audio/02_genai_architectures/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4a6c49c81d911a8e9c73060cd3c806ab8730d84d7b1835c2dacfadcb8c864ac6",
+    "size_bytes": 337
+  },
+  "audio/02_genai_architectures/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "50aa7336817d029b3b8725be13564fdc7c973b2aef8270ab13c6cb54d77c7450",
+    "size_bytes": 337
+  },
+  "audio/02_genai_architectures/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "43100d6120604ea474a6a1c889104d1583d8f192ce85a53f63326a8da45c07a3",
+    "size_bytes": 337
+  },
+  "audio/02_genai_architectures/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f1d4d9340de54ad194c9fac7a617daaaf58594cdaddf79c02eb98d45929ae2b5",
+    "size_bytes": 337
+  },
+  "audio/02_genai_architectures/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "70c3922aa779640122ab7a092644eef069506d9ab8651752cf4a40a3a772aafb",
+    "size_bytes": 337
+  },
+  "audio/02_genai_architectures/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "34401066db30951bef18c5596cc4a1dd31811ae594acb8126d1f64f9f3800fda",
+    "size_bytes": 336
+  },
+  "audio/02_genai_architectures/paper_ranks/url_backfill_report.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "05a42d2f01ca204ffd641fccad91f42e76cfd0841e6f47f813b5dfa26d89b5c5",
+    "size_bytes": 347
+  },
+  "audio/02_genai_architectures/paper_ranks/url_backfill_report_additional.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0d858b0b40ed27b7962c3e875c1369bf10b40d1ee88fd7ab1927e134d2223e8c",
+    "size_bytes": 368
+  },
+  "audio/02_genai_architectures/paper_ranks/url_backfill_report_best_guess.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0b5b2d3d997b4b60c1332703ad58ddb34d62521a3b58c6fb936adb115efe937a",
+    "size_bytes": 368
+  },
+  "audio/02_genai_architectures/paper_ranks/url_backfill_report_from_reports.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "61e84b354348234bb4ecf395d840686b913e8736bcf5197d827303e44a49dc4a",
+    "size_bytes": 373
+  },
+  "audio/02_genai_architectures/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "66940a642f4a470d1f6721a50cfbce19c732155441ddd218202386f49f43ddf0",
+    "size_bytes": 309
+  },
+  "audio/02_genai_architectures/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "101c92be33a7bf12ace1913d81bb9d17051bc404cd6bd3c49f46632bb5f5580e",
+    "size_bytes": 341
+  },
+  "audio/02_genai_architectures/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7e6901f5144f0f4c616adba00682bf532bbd3d1e1c409bfa3430eb00d821a748",
+    "size_bytes": 341
+  },
+  "audio/02_genai_architectures/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0d242c994ca19008e6efac45ee65e567ddc705222a3bd42916b4bf0430e55b6a",
+    "size_bytes": 341
+  },
+  "audio/02_genai_architectures/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e475bee8342dcbb7f0cfcf3334f99272d4db93a58dcf8882cd44d26532626a1f",
+    "size_bytes": 341
+  },
+  "audio/03_data_preparation/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "78824090088cca1df67cd9b34a860ba9548d561e5c11eecef72f08fba85b1782",
+    "size_bytes": 314
+  },
+  "audio/03_data_preparation/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3aeaf06ebfb178893a08dbed57cced9c360468719d59e50302449bed7ecfae3d",
+    "size_bytes": 325
+  },
+  "audio/03_data_preparation/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b191e522dcd5197866edbd7d771a71130bac9ed4f1fe612354ad0614e489c4cf",
+    "size_bytes": 323
+  },
+  "audio/03_data_preparation/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d0121abba33b497432925a74032ba93ae9ebf9de0587bcf8fd1b26f3973dec6f",
+    "size_bytes": 327
+  },
+  "audio/03_data_preparation/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e35386e18f3ce197bf9c76ffbf88fd64db55b131177f4853e953ea46f33e7951",
+    "size_bytes": 334
+  },
+  "audio/03_data_preparation/focused_podcast/slides_from_script/assets/paper_images/Boomerang_Distillation/extraction_results.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3c383b221269209240ed55d0469fed17339ad0081734d0243077be410801944b",
+    "size_bytes": 408
+  },
+  "audio/03_data_preparation/focused_podcast/slides_from_script/assets/paper_images/CleanPatrick/extraction_results.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2ef9e15a9c02e9b41ba24dc9adea20b0901e5e62170029e62e3b8cd75ad2e0b0",
+    "size_bytes": 398
+  },
+  "audio/03_data_preparation/focused_podcast/slides_from_script/assets/paper_images/Hyperbolic_Dataset_Distillation/extraction_results.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b0d6eb02f819388c941a01868222a9a5e2de54cfd2f661f4d86de3604e92ef43",
+    "size_bytes": 417
+  },
+  "audio/03_data_preparation/focused_podcast/slides_from_script/assets/paper_images/Latent_Diffusion_for_Dataset_Distillation/extraction_results.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0f2e774ef0e1af420d21d264c496bfd3899074088d2a0c27e7dce5e6714d5c63",
+    "size_bytes": 427
+  },
+  "audio/03_data_preparation/focused_podcast/slides_from_script/assets/paper_images/Linear_Gradient_Matching/extraction_results.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "aaff2ae251a742e33aadabd9b4f025619fc5502b32ca06ff23436c4429d1f003",
+    "size_bytes": 410
+  },
+  "audio/03_data_preparation/focused_podcast/slides_from_script/assets/paper_images/PrefCleanBench/extraction_results.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ac52d2051ab14a9045f0c965b76247cc3a49449ea3922759770148d840d27390",
+    "size_bytes": 399
+  },
+  "audio/03_data_preparation/focused_podcast/slides_from_script/bullet_points.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9b601e383292ab8223997ca8be4f6cc13b364fba42d455cc41e2dfdec7524e21",
+    "size_bytes": 360
+  },
+  "audio/03_data_preparation/focused_podcast/slides_from_script/slides.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "60f4d9da57215fdf4d19051f9809fc9b6718f4d810549e8788bd84d2cfada789",
+    "size_bytes": 346
+  },
+  "audio/03_data_preparation/focused_podcast/slides_from_script/sources.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b016e104ae7f022dc783109e47b13c04f223d02bf58f00bf6df22ec893450dfb",
+    "size_bytes": 344
+  },
+  "audio/03_data_preparation/focused_podcast/slides_from_script/sync_data.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7f56640a5a5ad72eecf65ee0df5b06d76205e62d1c0d2ca61593cc0f737ce969",
+    "size_bytes": 347
+  },
+  "audio/03_data_preparation/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a1c25c171736cdbc60e6f8be726a0464657f0a338bc94ab870422ab82c2bd58b",
+    "size_bytes": 321
+  },
+  "audio/03_data_preparation/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a4b1c52fd5b900cc4e5ca94c57c4b87cbf1c0252fd3e1d4f7237094f9e6e005f",
+    "size_bytes": 321
+  },
+  "audio/03_data_preparation/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0792d36e8e692ac042161da18d268f8b8ef07847b8019681f1c970a04215bd2b",
+    "size_bytes": 322
+  },
+  "audio/03_data_preparation/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9dfc81e307697e489c97737d7bd7e46c27c784627bfd4c662ff968cec3799fed",
+    "size_bytes": 321
+  },
+  "audio/03_data_preparation/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a110880b599737ba319ad22aedb47f6faadba6fed6951652e3cf4012e8147a85",
+    "size_bytes": 321
+  },
+  "audio/03_data_preparation/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "24cf4276f0b608ee3bc227432aaf344cf4874d355b2086e614b88a9c469e82c6",
+    "size_bytes": 321
+  },
+  "audio/03_data_preparation/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b31d1e9ade4b7783ac1d96e552e689bf9d75ce2c9e6d0bce6fc8973a3022a181",
+    "size_bytes": 321
+  },
+  "audio/03_data_preparation/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "30c54e39e0ec6e02c4de87f5ae6830ab12432cb10b96104cd895cc65fab66c59",
+    "size_bytes": 321
+  },
+  "audio/03_data_preparation/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "507bf365a615bb62915a17f035f03a769585c8e31c272344b42a2ab578a7289c",
+    "size_bytes": 321
+  },
+  "audio/03_data_preparation/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e6b354ac62ef29f981cf0ed3c1a90e767d732a9c4dbec2cefc984cbaa3f1c822",
+    "size_bytes": 321
+  },
+  "audio/03_data_preparation/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7dd8791006c59dc8f3d09785087d0cb198d8471b9587ea14c757765404dfe80e",
+    "size_bytes": 326
+  },
+  "audio/03_data_preparation/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "15c90a35700e4bad7c04c998daab4013d5a577244fdaf3dc06753c208e476239",
+    "size_bytes": 334
+  },
+  "audio/03_data_preparation/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a8a8c8394ebbf6d086fd85eb134c158aa0c4f546892cda644795e357c7c8cecf",
+    "size_bytes": 334
+  },
+  "audio/03_data_preparation/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "594eff7279d75c1972ea5ca69f3d84713053f3f9a74e33aa8c35f0007f6eb59c",
+    "size_bytes": 334
+  },
+  "audio/03_data_preparation/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e347ded9d296be5b1acb0c49c25f709df2075f45b5d52a7eab9c78848d38d912",
+    "size_bytes": 334
+  },
+  "audio/03_data_preparation/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6d646f15c8fa2b8337224cfe90c591b63f4309b948b5b89fec2cf0c73309c5c5",
+    "size_bytes": 334
+  },
+  "audio/03_data_preparation/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0b3ddcd9762ead919c9141980729c61556536e1ad0f9ea54f13f422b0cddcd81",
+    "size_bytes": 333
+  },
+  "audio/03_data_preparation/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d6f0e5b19d7969018e9db31dd27362d4f5eff4202c9419e1253053b3ce84f663",
+    "size_bytes": 306
+  },
+  "audio/03_data_preparation/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b5c93a4e05bb335496ef583d321b9104a42a3d46c9a9d417a28b3cc4fe12e3b8",
+    "size_bytes": 337
+  },
+  "audio/03_data_preparation/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "395b914fa9bff1895708c538f2427acdc046c03d0f18a79001b2800a9fa5b855",
+    "size_bytes": 338
+  },
+  "audio/03_data_preparation/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "45da5bd0f35893b7b6b5d0c68964eb95a6d2d7d8b677c664366d8b17fdb166c6",
+    "size_bytes": 338
+  },
+  "audio/03_data_preparation/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "42a130483f5ed49bb6a1dcdcf40cbe5e5b591b055f1eff2acc9aa830f9dd89f8",
+    "size_bytes": 338
+  },
+  "audio/04_data_attribution/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "57fd201ad0fd3b6558d565121cf110ce6f3404ae39f113aa7146c97b44c62fc4",
+    "size_bytes": 314
+  },
+  "audio/04_data_attribution/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5afa7f0647f0142de21c522d7091f89620ff87cff3953e316b1896f675905440",
+    "size_bytes": 325
+  },
+  "audio/04_data_attribution/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c9dd5e56ef66f97f6348772dfc4f43c3511827edbdebf0a6d5ab87a211b35c85",
+    "size_bytes": 323
+  },
+  "audio/04_data_attribution/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a5e50e6643e7e7898cbf6bdc1f237a1dfc927ed82fb69cf0b1da90370023bbd5",
+    "size_bytes": 327
+  },
+  "audio/04_data_attribution/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "74f25332fe57a4a1fc4b8dd9167643cb032b22ea5d4aca72844d072252a8ddcd",
+    "size_bytes": 334
+  },
+  "audio/04_data_attribution/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "25d281cc9ec5f843d471ec046c959f75b96bcf2fb45a92fe6decfef634de5cfe",
+    "size_bytes": 321
+  },
+  "audio/04_data_attribution/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3776059c89e5879ec0256a8a524c5ce9b09cc8de494ca3df1ffa8bd18d4bdf6e",
+    "size_bytes": 321
+  },
+  "audio/04_data_attribution/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "1255f46eff140d2d839c4baa3409fb09f972bd342f94b070e1f721b78d42331c",
+    "size_bytes": 322
+  },
+  "audio/04_data_attribution/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9869a15ba857f76fb6761e0e2481986ff467343cb8205fc3d0afbab299166e13",
+    "size_bytes": 321
+  },
+  "audio/04_data_attribution/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b045dab1d0d2604459a8393a0065c5d7d732d62fad6d948197e49b0a8e9312c4",
+    "size_bytes": 321
+  },
+  "audio/04_data_attribution/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8e23168cb5c463af7be8516cc39504733b96a3dfeb060a01e5390eb227ec7c01",
+    "size_bytes": 321
+  },
+  "audio/04_data_attribution/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7515af360e4c02a27caded34610014b764528b7b455154e60066d5d9d1d741e5",
+    "size_bytes": 321
+  },
+  "audio/04_data_attribution/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d532f252c800d888ee997dd4f1e1d927c16afe89957d10477ea723a05c2dcd82",
+    "size_bytes": 321
+  },
+  "audio/04_data_attribution/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6ad695ffa8749865b17b35ef2304d02924bb0e44edc996f92060a13bf11629f3",
+    "size_bytes": 321
+  },
+  "audio/04_data_attribution/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "93a73bae00911bf0cc77514587408f8eb5c62901d57157863a8459224f82e2a7",
+    "size_bytes": 321
+  },
+  "audio/04_data_attribution/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e23b621588bfa0f1ec6d3f36c79bcfa4c7e4e977099d12feb1567be943cb2f71",
+    "size_bytes": 326
+  },
+  "audio/04_data_attribution/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d06fef31fa47326e186e298f8fef6b321632ff68e1474277f216ecfae481fc6f",
+    "size_bytes": 334
+  },
+  "audio/04_data_attribution/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "354acba4f967737636032d3f8fcbc70748b380fdf01aea51efec5fa7d90133ec",
+    "size_bytes": 334
+  },
+  "audio/04_data_attribution/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6770a94e6f5dfafca445b31af7eb3ae8a08b50ca4cf8d223df6e7974c76ffc51",
+    "size_bytes": 334
+  },
+  "audio/04_data_attribution/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b085b9cd51985dee92de526a90b409dfd8c4e860e4c8c0d692e6ac952092d15f",
+    "size_bytes": 334
+  },
+  "audio/04_data_attribution/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "01d21a22f8304a3aa647759fc33331e7b242fb3cbd6b2e35402abc0b760634a2",
+    "size_bytes": 334
+  },
+  "audio/04_data_attribution/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "cb8a4f17ccae47caf254b0569650d9a2b28906ad30e5bb34f3db329bb08a55d1",
+    "size_bytes": 333
+  },
+  "audio/04_data_attribution/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "585a97474e7e47e2fd0020ee1a91d0cd42e998202829f7c8ef4e8aa538ffb8fe",
+    "size_bytes": 306
+  },
+  "audio/04_data_attribution/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6fda48c06d68e8d735a696b0c34a1f82dc292f45db520610a2007958399f3a71",
+    "size_bytes": 337
+  },
+  "audio/04_data_attribution/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "925c5df82fbb1a3cc56b8a2db32a4b8719c4b4256d39c30847b4ab0d184c72da",
+    "size_bytes": 338
+  },
+  "audio/04_data_attribution/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "485b7d24f7f062cb213040c31c1ddff746cd7b2a3f7bdc4edbf7bde903b2b8cb",
+    "size_bytes": 338
+  },
+  "audio/04_data_attribution/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "429dc3d7aaa28faa734ce29c9902dab983ac154d3f46a2bec5bc7bd0a1001dc8",
+    "size_bytes": 338
+  },
+  "audio/05_data_markets/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6cbb68bf85057408e4187f6874b6e884c53ed625dc4ce2214591df23fcfb94d6",
+    "size_bytes": 310
+  },
+  "audio/05_data_markets/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9265ee6b6426943554a1f9dd67feb71764e0ce5061339e4b1e29438e7c8a5abf",
+    "size_bytes": 321
+  },
+  "audio/05_data_markets/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0cafe633664a7719926ee3cc94cc4a9b1861b1980204bb69764b64e9bbacdf22",
+    "size_bytes": 319
+  },
+  "audio/05_data_markets/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "72d78ca90beddc340f347b0acea21b5e858d2ce4cdb1e9c164f3f43e5ed7e476",
+    "size_bytes": 323
+  },
+  "audio/05_data_markets/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c547af1aca7441ebaebdf44e1d6c0deaf87c8c79d71768961c857e216c2d3c40",
+    "size_bytes": 330
+  },
+  "audio/05_data_markets/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6cce8e0a8a7e4c2f7f228afe84c651bb9b2fce65443ecbe5247753ce39f23898",
+    "size_bytes": 318
+  },
+  "audio/05_data_markets/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "09396748dd7901b0a434c04450fc5086626ce25bee70449010a7731b93ee53ff",
+    "size_bytes": 317
+  },
+  "audio/05_data_markets/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0a8267a7126ee16649294ed0331f873acd5c0186ecc5546e59948fed63639781",
+    "size_bytes": 317
+  },
+  "audio/05_data_markets/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "da78c7624ea713cf5c8a589abfe1c890e51c67d649ec073953f9bc6f6e5ed97f",
+    "size_bytes": 317
+  },
+  "audio/05_data_markets/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "23f2e7fa03a3e0d59102da7c1e1e5757587b848e66deafb6925afec328c3dd02",
+    "size_bytes": 317
+  },
+  "audio/05_data_markets/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6f1e45499e591df5e4f25a3ec6c8d1343da4c90cd7e5c2a2e0ebe21ee87ada88",
+    "size_bytes": 317
+  },
+  "audio/05_data_markets/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "cf26cb768e5a0bbf89588353a2ec2545117020beedceaceb7b3b729eb68f2993",
+    "size_bytes": 317
+  },
+  "audio/05_data_markets/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e539f41629b5f7037e6e7de3b869e902b7093b58a103d82422847577610a0c3a",
+    "size_bytes": 317
+  },
+  "audio/05_data_markets/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "306b6e3a4d6280805b8abb31f4430bb4f1e3809d389230fb7fc95b6921dee0ef",
+    "size_bytes": 317
+  },
+  "audio/05_data_markets/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0ea2f8870518838be42503221c05b2e4e9b55adfaf2a89ceb526986b4543361b",
+    "size_bytes": 317
+  },
+  "audio/05_data_markets/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "1b0e5814f6eb7be45c474f27eab8e228a060213b007b0fdf6d08f1dd6b925e59",
+    "size_bytes": 322
+  },
+  "audio/05_data_markets/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c159a9c2c6a1f60494006cbe7c2d3665e688eeb87379e245b1785754c5efe639",
+    "size_bytes": 330
+  },
+  "audio/05_data_markets/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "36559db701e11d7b8c61f7bdd25b0b38ed55a9b2f4bf60d3f75fbfc874352bf4",
+    "size_bytes": 330
+  },
+  "audio/05_data_markets/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "46f3504fa7f7abe60c78a04d3a7b84673b9b8a8382a6ebdf7e3161eebb0d85b8",
+    "size_bytes": 330
+  },
+  "audio/05_data_markets/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "92a6265378bdb39f46a4cef14e65fd5548cd9e79220a95ec551ea9f530e812ad",
+    "size_bytes": 330
+  },
+  "audio/05_data_markets/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3a6e4ee90e6499e04415318ba1b914ed8462e9d2ee150667fa4a3baa7b42782d",
+    "size_bytes": 330
+  },
+  "audio/05_data_markets/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5cced2597d788d71b78a9396e7a5a8f0190d1f2cd4b978f8e174d8687cb0f537",
+    "size_bytes": 329
+  },
+  "audio/05_data_markets/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "1a14fb1351a1deb96f2b9a0db01e2294e78251d27628870de3772f48354ac275",
+    "size_bytes": 302
+  },
+  "audio/05_data_markets/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "49fcef981d3092a8c0a16f33f6c0db84c058390c10b5b3d539ad70cc057bc44d",
+    "size_bytes": 333
+  },
+  "audio/05_data_markets/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7b5c8f71d2ec4fd890b0b192d8c5563e2de5cc3160a6e6829196cf3dcf818758",
+    "size_bytes": 334
+  },
+  "audio/05_data_markets/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "daea2a0aef7e13162402770cd9493df5986e5151bbc4f6e69b79291273921090",
+    "size_bytes": 334
+  },
+  "audio/05_data_markets/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d288e955f343ddfde636563b026d6a39e5908a4034d57dfcb28d2dce12760657",
+    "size_bytes": 334
+  },
+  "audio/06_visual_models/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8dd258b6c7abbed4b57c1874e633c727423b742f3a98d3d77a3ee6a163c58be8",
+    "size_bytes": 311
+  },
+  "audio/06_visual_models/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "48a0c1e6437d2b085c7f4f48911fbe24ddac19afc1ddc8800097fa9585a5041d",
+    "size_bytes": 322
+  },
+  "audio/06_visual_models/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7d429bb6c78e1ec721d3a77a7db858f81ca25c5f6020a46c0f955de17c84896c",
+    "size_bytes": 320
+  },
+  "audio/06_visual_models/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "25ceb53db13498e935c12c4e527d9b2be7d5060a00d2528ec7de06402fdf829c",
+    "size_bytes": 324
+  },
+  "audio/06_visual_models/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f5c85742461871aa5572332c15505496f4dc248e287c6c60276e985b3f33bb92",
+    "size_bytes": 331
+  },
+  "audio/06_visual_models/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7dcc29386a58783358c2e61bb77d74278c64aca74c419241407fa8e8a6b1ee93",
+    "size_bytes": 318
+  },
+  "audio/06_visual_models/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5fb4bc4a06f5a19604e713e44a73da52b95f74a79a238390744755e1906137b5",
+    "size_bytes": 318
+  },
+  "audio/06_visual_models/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "43151d607da53985a6c898468ec4aeadefc71efdac38eacf53c89cf69541fea7",
+    "size_bytes": 318
+  },
+  "audio/06_visual_models/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d006f43371b73e2d37b470a410eaf8e34b4ad1dd292d46ba203cd3547c178a41",
+    "size_bytes": 318
+  },
+  "audio/06_visual_models/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4b273a41adcb7789d778a7cc1eb7e92a048962a2cd4d5073fcac662b8930df58",
+    "size_bytes": 318
+  },
+  "audio/06_visual_models/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "31ba6ef3b8553c0dc4f7c1811106124c324b9bb4b6099bd3af5409bd02b6ff6e",
+    "size_bytes": 318
+  },
+  "audio/06_visual_models/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f928bd35712dba65cc429daa6ff3193e2c31e6cfa4b57f986d8eb03a3470f10c",
+    "size_bytes": 318
+  },
+  "audio/06_visual_models/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4a7f47d63a34d381cf38dcf6d6cd3b22a28220d9fabd5635a871e0fc4bfd5da9",
+    "size_bytes": 318
+  },
+  "audio/06_visual_models/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "92dbba6d03ed32a03fceaa6be20b1be34cb2b4270d321bef852f7b263f0b14bd",
+    "size_bytes": 319
+  },
+  "audio/06_visual_models/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "49a8a9a8ab89c1d7ddd7fe2aac91e4792d28113fb262bb1e9b4e2a2689a4782f",
+    "size_bytes": 318
+  },
+  "audio/06_visual_models/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6b83351f3c3165ce1a1c4f6bb7ecaeb39b51e16c64e221a6a233bcc528148633",
+    "size_bytes": 323
+  },
+  "audio/06_visual_models/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3910ef06a15f427aa7105486d6d52b183947b59e588fa8f2a4d6d7fe6a90c797",
+    "size_bytes": 331
+  },
+  "audio/06_visual_models/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5ec258e4f257d565f0f2ebae747b408333ff143a6aeb2de6bf97e2c81db5e55b",
+    "size_bytes": 331
+  },
+  "audio/06_visual_models/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "86f9375dcbd6dff1288e5c234edca64c43cdeae88c3663a48393b1062bd24924",
+    "size_bytes": 331
+  },
+  "audio/06_visual_models/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4640b99bc917b7a1d173dfe89c009bb74180ae31d9029e3d2e60be8344cfe926",
+    "size_bytes": 331
+  },
+  "audio/06_visual_models/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "54bab95688c503ced16174e6ff8e2ba59a1d44ee68baef1b92e9cdf2e760c737",
+    "size_bytes": 331
+  },
+  "audio/06_visual_models/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2ff383b4c33408023d6b650ba1635e54cc94ede0fad9b2b3ac699c7fd827b917",
+    "size_bytes": 330
+  },
+  "audio/06_visual_models/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3c0388331e08a5ff8c84af4d1b4ba7587a015c17d369c5ac044a8a8702bb9ab0",
+    "size_bytes": 303
+  },
+  "audio/06_visual_models/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "22a1129e521897f5c7899a686abc834c15a680b025e105d9800b2f10ed38c671",
+    "size_bytes": 335
+  },
+  "audio/06_visual_models/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ddbdff3c96f97367c4a341662200de63dd3846cd7ea8b3f6cc605edb41259048",
+    "size_bytes": 335
+  },
+  "audio/06_visual_models/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "048f5cc9460f7abf37deb4771792ee968a1d715ed0949a323057ade37b50cb6d",
+    "size_bytes": 335
+  },
+  "audio/06_visual_models/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d57c8da6824f37b9e909cabe59f8b61f4c827bc9dfc776cca7f8d13402acbf87",
+    "size_bytes": 335
+  },
+  "audio/07_tabular_models/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e8ad4036bbed6de56e57221e622481c96471f1b424ef4f3be59b716f1c9957bd",
+    "size_bytes": 312
+  },
+  "audio/07_tabular_models/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "1b1fd9b0bdbe2015ba9df41806b1c9abdb4ba540d23cec0f3b61b04ec1f05ecc",
+    "size_bytes": 323
+  },
+  "audio/07_tabular_models/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d8cad7a799843b9a451649e7abbdf34a776d20e0facb7ddd2b5d23d2bb0bacb0",
+    "size_bytes": 321
+  },
+  "audio/07_tabular_models/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c0aacd6fd6eb315f49f826bbd99a7226823603ab84ad6085acf5b7b7e9447a93",
+    "size_bytes": 324
+  },
+  "audio/07_tabular_models/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f1c8cea87e3990021327541bd2c0352363a4f32d4b79a7f445111fd143aece44",
+    "size_bytes": 332
+  },
+  "audio/07_tabular_models/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8b966e46f374677d725c23401c58d60374f2a537db2950121775b1b0bfc654fe",
+    "size_bytes": 319
+  },
+  "audio/07_tabular_models/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "048c27acb7509f6c5a55b3bdec1523901d3281515cf1bf6aa69a018415cf67c1",
+    "size_bytes": 319
+  },
+  "audio/07_tabular_models/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "518ce8914dbcf511e377d244d0fe8ca45c71c3b1e425de0f00a42dfa6b17844b",
+    "size_bytes": 319
+  },
+  "audio/07_tabular_models/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "54d4e0903eba9abed8f1ba5b1a6e852f7537c6a4412aef0872bd70052e71b38b",
+    "size_bytes": 319
+  },
+  "audio/07_tabular_models/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ab52e54c6638368f4d55cc1dff811b7c1087c7f7cbba826d04f6db430a4e3e45",
+    "size_bytes": 319
+  },
+  "audio/07_tabular_models/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "58701bfc20067b9201f061158a5dd3db6d6bfd94f36d4d6ceffe50a6a8f7c548",
+    "size_bytes": 319
+  },
+  "audio/07_tabular_models/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "186ac8a115193e9786ff9384df40639aca324c7783a29bb46b9a07f713edbcb6",
+    "size_bytes": 319
+  },
+  "audio/07_tabular_models/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "bb0afb1201a7eb420163ef54c1626ed2549263d6cb21017e1878abc54089e7a9",
+    "size_bytes": 319
+  },
+  "audio/07_tabular_models/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3b2bc53257de893ee7f445d694e0973826a9a90903d99ca8e91d3904fa3fe05b",
+    "size_bytes": 319
+  },
+  "audio/07_tabular_models/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "893ad24efee80ed66bcc941fce266f8ebfb95fd730e44a21d6f3add33acbc692",
+    "size_bytes": 319
+  },
+  "audio/07_tabular_models/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b8d5676c3010a441381f28f4a1d9a3e5d7ad79182360d64c82a18cbeb2173cf4",
+    "size_bytes": 324
+  },
+  "audio/07_tabular_models/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "76b18c29335cf819eff4bf2c81551eb3b89b454b9adbf29db8edc6584905d1f9",
+    "size_bytes": 332
+  },
+  "audio/07_tabular_models/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f3382beac699ec735bf823128b74a1a7c7c2e4ce687ff9039d8c81003d75bd7a",
+    "size_bytes": 332
+  },
+  "audio/07_tabular_models/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "265c2d282affdae42cb6441d3746834b73f49c49ec31df407998bcfaf77fa44b",
+    "size_bytes": 332
+  },
+  "audio/07_tabular_models/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5a1bc61470c70a51a2f9bd6153eaa1d91cad1267c4f6577c21f02fa25399f61f",
+    "size_bytes": 332
+  },
+  "audio/07_tabular_models/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "41715a39a72e885778c9b77440b1040690b1f88d22f3db257346ee40808aefa1",
+    "size_bytes": 332
+  },
+  "audio/07_tabular_models/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "85408eb94ade3adf80dcf4540cb75e889ef92cf7768c2b7191dcdc66e53f1ef9",
+    "size_bytes": 331
+  },
+  "audio/07_tabular_models/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "48d4ef9c99f3f944fcc1a838c9f2d33989d17dbe0f0f4583572d07bbe0a6628f",
+    "size_bytes": 304
+  },
+  "audio/07_tabular_models/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "16c728e04379fb46832197b16f94dadea08e89b334604de14a2894323612b40d",
+    "size_bytes": 335
+  },
+  "audio/07_tabular_models/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e8094b3c321ddff4e37db043e7d419faa8257a503e248b759b697228d4f9c3ce",
+    "size_bytes": 336
+  },
+  "audio/07_tabular_models/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "01926f9f52e9005bc4f7f37ca6d931c403a8a2ac62de9f380a0c144e1d71e5b6",
+    "size_bytes": 336
+  },
+  "audio/07_tabular_models/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "05a5e61e4fe0c794af1680829dfe2a1e4055f67a5f029bad143fe26de96f3d46",
+    "size_bytes": 336
+  },
+  "audio/08_language_models/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "bb0148d868f3daa39782df80961e6f6014297f51fc0bb9ffaaeaf395a1d6897b",
+    "size_bytes": 313
+  },
+  "audio/08_language_models/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9d64985ed7efbfa8a3a540526a4a450ea5a359771b55287f7aa35912072c3521",
+    "size_bytes": 324
+  },
+  "audio/08_language_models/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "1133fcd2d239780e808d1a74fffc21f5cbb998bab2fc200e2f773dfa98d3e328",
+    "size_bytes": 321
+  },
+  "audio/08_language_models/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e991bd50f7415ee35e1feac467c304e092b3bbd5de81c82837b5d4483425ca10",
+    "size_bytes": 325
+  },
+  "audio/08_language_models/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ff097df09ba8ca01588bbd77d9e1559a7ff41f6c1b7a4dfa31c52720dcf28c14",
+    "size_bytes": 333
+  },
+  "audio/08_language_models/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "809e0c1cbc6e3147d47376bdfba80c3fa83b888da66c478dc429a4454c6115a6",
+    "size_bytes": 320
+  },
+  "audio/08_language_models/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "51e9d7b4b1c904aa716bfc7d4be27108c361f40354188bda6b02e01eb26609a5",
+    "size_bytes": 320
+  },
+  "audio/08_language_models/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "847c026fa746c00da9f7b37db8cff5e7ce1c167f421bc01957183701a0d90dc7",
+    "size_bytes": 320
+  },
+  "audio/08_language_models/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e86b433d60b0bc633d343e738f79dbd0f2dea4de35abe7d94296b50744e03ff6",
+    "size_bytes": 320
+  },
+  "audio/08_language_models/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0ef87d3328df8080587e2a90c92c9ac787f3f1ddb60741f58f3fbc1ac2c3a0d5",
+    "size_bytes": 320
+  },
+  "audio/08_language_models/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d6097d012edf46e808edf173c1db61354c7d284084c4e801d141b8206c6dffd9",
+    "size_bytes": 320
+  },
+  "audio/08_language_models/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4454c69e8e55638b23510292019f0a00de4cd595ed9c58fa480e1700cb61034f",
+    "size_bytes": 321
+  },
+  "audio/08_language_models/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2ba5ed040ee501be6859feaaba2a0447f35c68b2c7ee94564d394d1861ecfe9e",
+    "size_bytes": 320
+  },
+  "audio/08_language_models/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5c59c53578a9b939099a059527e758c9f4e33c72b693060d2ca5f5c53e874925",
+    "size_bytes": 320
+  },
+  "audio/08_language_models/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "08860832b8af8fbca6be001d678271c850cbb7d74f05ef80a6a36c01e7f1ac2c",
+    "size_bytes": 320
+  },
+  "audio/08_language_models/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6ff2f99e232740e63568841a3d56dbc52ebf595b857d159e22da491011ace06e",
+    "size_bytes": 325
+  },
+  "audio/08_language_models/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2481bcbf315b3b66b2c1c498fc68451f713753813d0d888356ac025a85380940",
+    "size_bytes": 333
+  },
+  "audio/08_language_models/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ddf056704a9c3348deb9e472fc4ce1399451ead75f7087e7cd28872f019842fa",
+    "size_bytes": 333
+  },
+  "audio/08_language_models/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e0aebfb05e3573279bcd371264bb33377d2aba02e4292723ea68ee9e045a5fe3",
+    "size_bytes": 333
+  },
+  "audio/08_language_models/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "13a3034951b47cc4b515847dcde7b90527059c229f36d77ae93629562f9c73cf",
+    "size_bytes": 333
+  },
+  "audio/08_language_models/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "03ff87e51da336e635c68af8bdc6b2ad79b6bc15c06184405203e46473be6649",
+    "size_bytes": 333
+  },
+  "audio/08_language_models/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2c120f5ca44b9b2eeb3eece32d46f0113abbe60f27cf9bd81968a4491c2ae4ad",
+    "size_bytes": 332
+  },
+  "audio/08_language_models/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "caa388787a6a4e1c3eb45a425d27b99bc254333b07e77cdc8679fa57a4eef986",
+    "size_bytes": 305
+  },
+  "audio/08_language_models/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f6478119453127e46192b9cc748d27cc9f5a341a66c63f07258f6b5519942a05",
+    "size_bytes": 337
+  },
+  "audio/08_language_models/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "455ee06582c6d991f24a6835a01b4f90577473ba877b4f19e0c33df7ce10f475",
+    "size_bytes": 337
+  },
+  "audio/08_language_models/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "22273b41686afb56eed90bb3830f8230cc80f3c0c5a8daee37d73747c0cd6c8a",
+    "size_bytes": 337
+  },
+  "audio/08_language_models/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "643147ec5596a3a62962fc8a1987ddfe58b265d523d1376a06293192cd2b4525",
+    "size_bytes": 337
+  },
+  "audio/09_genai_in_science/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6e9dddd797a8977552d27cbff95bf8312de74e087c6018d5b4b9713d994c974f",
+    "size_bytes": 314
+  },
+  "audio/09_genai_in_science/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "cbcfe8d62745b6095d0293fbe95463eaa89b30a3e7be4f99a7c322095de423d8",
+    "size_bytes": 325
+  },
+  "audio/09_genai_in_science/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "091b894f669876ed66db86ebf8bc06b93d00b1e974cccf2a8a9e2a76fa715cd1",
+    "size_bytes": 323
+  },
+  "audio/09_genai_in_science/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "160f583dafa1488c7b04c163bcffc54b416bc2b8625e41509fa1af92ec5a55b1",
+    "size_bytes": 326
+  },
+  "audio/09_genai_in_science/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "52d98fb2f1312fe09aea7b27616c7519d13755e2c50477bd0b6df6b1d442ac9c",
+    "size_bytes": 334
+  },
+  "audio/09_genai_in_science/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5b9c04385ed25d938251861cfad39ec6256f02023f6375289e05b3080c094fc9",
+    "size_bytes": 321
+  },
+  "audio/09_genai_in_science/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a547e9b3fde9ad5ecf2cbf52301ec097ac0c47be6c034f66f848040b4890a7dc",
+    "size_bytes": 321
+  },
+  "audio/09_genai_in_science/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c3c304a58cdf95b7bde994ada3c87eaa4eee8004cdc730bfed643dcbec2371d8",
+    "size_bytes": 322
+  },
+  "audio/09_genai_in_science/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e7e9ee84e2906bc2a5bd0188f59facc6bb3b94b38fc49d25d0f796097a0b23dd",
+    "size_bytes": 321
+  },
+  "audio/09_genai_in_science/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "04ea7c11b9a7559d25806bffa1e042669ba09453f5b5c4e6282bfd880d13251d",
+    "size_bytes": 321
+  },
+  "audio/09_genai_in_science/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9c3a672698b80f62fd152311b1c1958d856f20c7fdf31ad946051152172eddc7",
+    "size_bytes": 321
+  },
+  "audio/09_genai_in_science/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a9051f7b2b55031e1b11cf17c9e2f1a9b813620dda1ba0cf95144ee2728a1568",
+    "size_bytes": 321
+  },
+  "audio/09_genai_in_science/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c24cc9e711550fa6920c80ccaf88ba14569c0c6df42a5d665309785920d4c502",
+    "size_bytes": 321
+  },
+  "audio/09_genai_in_science/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "80642246876ca8e965532b3c9b25f812a30f39ae431360d30fa918f4cf66498e",
+    "size_bytes": 321
+  },
+  "audio/09_genai_in_science/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9724aaf23690ddc18b99a25257b098ffaa88515653d9d5d4c6c14a8be44148f6",
+    "size_bytes": 321
+  },
+  "audio/09_genai_in_science/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "da9b9b7a883fe13d5136c09f516b48e73869bfbb1249e20b4349fbf56c831986",
+    "size_bytes": 326
+  },
+  "audio/09_genai_in_science/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7ff22993c8be1735c7dfd36c481ec1ac6ca4fc8e8ab5451374f3983a79cb666b",
+    "size_bytes": 334
+  },
+  "audio/09_genai_in_science/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0409e335ee7b0db153762c2f2efc87bd656ffe40e537c036c8ad71ed1c0f7c71",
+    "size_bytes": 334
+  },
+  "audio/09_genai_in_science/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "45e372ea405bca76634929a97fd107439347b1bd69262a7707ac770aba4a6dc5",
+    "size_bytes": 334
+  },
+  "audio/09_genai_in_science/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8cf5199f1d230cf6ae5f5ef624e43bef38cf0e693fd5dfbd8b2977cc292a5483",
+    "size_bytes": 334
+  },
+  "audio/09_genai_in_science/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d8af7900530323fda8f49d640fd2a0fd1485780b884deb4db724ec42d5a6ad56",
+    "size_bytes": 333
+  },
+  "audio/09_genai_in_science/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9c491ba1b6d6d27794dbad26078c2986ab439a720e9ed9d398affed9b1cf22dd",
+    "size_bytes": 306
+  },
+  "audio/09_genai_in_science/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "46538460fa97089f8da452675ac9eec68a4b77d7d492a2161ea730bdbb4009b7",
+    "size_bytes": 337
+  },
+  "audio/09_genai_in_science/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c73c663ca803a738019df0b9b32105e85f21d166ff922972e84e9f1596ca15ac",
+    "size_bytes": 338
+  },
+  "audio/09_genai_in_science/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "42183ec6d4aed752d171b13c8f5c07c4dcd975a6cc20fe5b6f8883b9a5a3c0c1",
+    "size_bytes": 338
+  },
+  "audio/09_genai_in_science/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "11b751766a0e54201c6f00a55999fff437ded343459076cfc0bc8e427f13cb75",
+    "size_bytes": 338
+  },
+  "audio/10_serendipitous_findings/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "05f3e171377be04f7ae4b84f479de7408bb60f33c0e60b6e62b60f5dfdc6ad29",
+    "size_bytes": 320
+  },
+  "audio/10_serendipitous_findings/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "18fa11541037de2fe6e03b8559f505929429918622ac8094efacf89febf19975",
+    "size_bytes": 331
+  },
+  "audio/10_serendipitous_findings/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4cf4def08b5a1b48371227df190899eb028d5808c3d445b0d817e7de5b1e20cc",
+    "size_bytes": 329
+  },
+  "audio/10_serendipitous_findings/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e04748b9b1fe8a74ed9b8f598dc1d28ec3ecad89553ac9b32cc01909bdf38284",
+    "size_bytes": 332
+  },
+  "audio/10_serendipitous_findings/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "99b3fcf2d4d6677128a2744ffed80e47adbe608833774fd5e44c429171cee127",
+    "size_bytes": 340
+  },
+  "audio/10_serendipitous_findings/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "00e0b0daf04afe14109f5f1c8cacee8ddc5deb87eea147230e7a2b813afab04e",
+    "size_bytes": 327
+  },
+  "audio/10_serendipitous_findings/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "00b369f18e3611bd9f5db89d29755776d1131c86346f9ab95aa375cef18faed6",
+    "size_bytes": 328
+  },
+  "audio/10_serendipitous_findings/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3fcf2a21bf38d313e7c5a99d646a9750527c324003de4f4c90fe55a82f6525df",
+    "size_bytes": 327
+  },
+  "audio/10_serendipitous_findings/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9d9f718d760ecfb943e07f8433ea03b4d7c5a6a80f172483c9eb6ffd51dcaf68",
+    "size_bytes": 327
+  },
+  "audio/10_serendipitous_findings/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6edf02cb6e00cc07cd32a8bbfb965a8762219d370b62c1ad76987b10411bb09d",
+    "size_bytes": 328
+  },
+  "audio/10_serendipitous_findings/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "343dbf3d7ad434674d416121aef092c37c1f2e20f8ba2a5b4ac52aaa758c7471",
+    "size_bytes": 327
+  },
+  "audio/10_serendipitous_findings/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "202d243223e6c1f51e22c90aa0a94f129aae3aa663efbb61b1b9ebfe06e6b2e4",
+    "size_bytes": 327
+  },
+  "audio/10_serendipitous_findings/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ea9b03aaaf042128203ffe003069c9074d651e7a4019a44ff6bd3c692a1144f6",
+    "size_bytes": 327
+  },
+  "audio/10_serendipitous_findings/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e724c7cf89bf33b293a9b3b240b4c857c0f3f1e4691e0919bc641e74c18c4dd0",
+    "size_bytes": 328
+  },
+  "audio/10_serendipitous_findings/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "331422a7783b7c1931179c148e016c37e3e8d2fa158fb1104830da9e0a9d07ac",
+    "size_bytes": 327
+  },
+  "audio/10_serendipitous_findings/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "36580dc497678b52faa17880f8a9bc04872d4f77ce36afe6dbe1b5a5a1b01fa8",
+    "size_bytes": 333
+  },
+  "audio/10_serendipitous_findings/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "26bacf01d336592816e992412c1dfed3d20d03fab63b227e6df8eea4f5f4be3d",
+    "size_bytes": 340
+  },
+  "audio/10_serendipitous_findings/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6a571fdb7561947c3413f792bde8aa540d46bbc4c672570ea226f5a83b4a6eb8",
+    "size_bytes": 340
+  },
+  "audio/10_serendipitous_findings/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f68e359c2c3e61f6a96c90cbe40d22cfbf3063914673f65968f027726745ee8e",
+    "size_bytes": 340
+  },
+  "audio/10_serendipitous_findings/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "15d52e89fdb97f94c5bb5a1593f2d1175b5a5de9fcedf5588a85cc9e31a76884",
+    "size_bytes": 340
+  },
+  "audio/10_serendipitous_findings/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "107c3ce96f5987a156eaa106025a9fb57afc52e4df8eb04fe1c58de63e1b954c",
+    "size_bytes": 340
+  },
+  "audio/10_serendipitous_findings/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "bc953bc2e618d66559a026d83e78a75c444acbce92cfc0bdddb6ca03611f87be",
+    "size_bytes": 339
+  },
+  "audio/10_serendipitous_findings/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "005d133344a8fdfb01769b7d8ecf0a1d39179bc4e68d21f6ee246ce07a22234e",
+    "size_bytes": 312
+  },
+  "audio/10_serendipitous_findings/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5c8dd2dee5b32dbed0d3cff38c8859582a8b126dc6d538ba1317a30a8a51be56",
+    "size_bytes": 343
+  },
+  "audio/10_serendipitous_findings/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4d69f4c8b5cbca8ac6a07894c22aae3c7d08da62b71204381b34c6d143ef8e87",
+    "size_bytes": 344
+  },
+  "audio/10_serendipitous_findings/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "bd4612d22d4fffb8a8139c6e81e3a8312e10417522e9ce9448d579096dc6e718",
+    "size_bytes": 344
+  },
+  "audio/10_serendipitous_findings/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "fef7a0a91fe8195cafb4692b06a23c608fb47f342b2445a6177f8daa829611ce",
+    "size_bytes": 344
+  },
+  "audio/11_ethical_problems/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b48425efbc5b0669f2772d3dc206e22aff1edc3136e4aa200a3664ad21d0f559",
+    "size_bytes": 314
+  },
+  "audio/11_ethical_problems/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d75c74a4ed2326f15c9b81a396b03d3e3d7f8ad3ef0c4b656cdb45553071e86d",
+    "size_bytes": 325
+  },
+  "audio/11_ethical_problems/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "05707bdb3ec77d762005f792a921cc80feca6d750c432927117e276cd9ab8d1e",
+    "size_bytes": 323
+  },
+  "audio/11_ethical_problems/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8a1c2e2d38b1ef3f4bd74aff68bc6548c96bce306ed277ee8876a710b1515248",
+    "size_bytes": 326
+  },
+  "audio/11_ethical_problems/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d93e2d4d789b1e2d956db27ab3d6f7dd0e7a4fdc41b919efafc06a97cb098d5e",
+    "size_bytes": 334
+  },
+  "audio/11_ethical_problems/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e6fff449310b4174a19ee6c268ba3d7ed0b2cde4f5947727863688e89e602776",
+    "size_bytes": 321
+  },
+  "audio/11_ethical_problems/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "081a6f04041e625bfc6211a4db755e2b9e3cd7c41cc675911148c0e1f9c2d269",
+    "size_bytes": 321
+  },
+  "audio/11_ethical_problems/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c3e957bd4374daca8365c443dba93e5c8057e3c4c53c7b05f1f99fbc3844d3a1",
+    "size_bytes": 321
+  },
+  "audio/11_ethical_problems/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e95dbca504e0dc9e870c3ac3241793fc67516a8367bae2c22e328817f57a733b",
+    "size_bytes": 321
+  },
+  "audio/11_ethical_problems/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2819f49787caf9786b40241bf996c5264b45307e87c94fe156be3c963c936652",
+    "size_bytes": 321
+  },
+  "audio/11_ethical_problems/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "818d6fc319452883fdce604299e973d3c2165a93fcb93757be2af5332cf72bc3",
+    "size_bytes": 321
+  },
+  "audio/11_ethical_problems/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "efb99167330a5a9d37f80864d9accaa7c54d08b6e1d4f4677dc7472ccd4cb864",
+    "size_bytes": 321
+  },
+  "audio/11_ethical_problems/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4591486cc22cc1f070ab437318c81835a4df02c8b9678d435d6b8c232e06e08c",
+    "size_bytes": 321
+  },
+  "audio/11_ethical_problems/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "dc7f874e5430d50863cf2591004751a8f92bdad05f43b435a665b3911d7b7a04",
+    "size_bytes": 321
+  },
+  "audio/11_ethical_problems/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "496f04f7781876f14c3c56b2e187f0ba69e9b9c8783d900d3a51c4ea26ca3e1e",
+    "size_bytes": 321
+  },
+  "audio/11_ethical_problems/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3b38581f5d2ede9ae5a03a59dd0d6cd23c95ae313de49407f8dc161469a19c4d",
+    "size_bytes": 326
+  },
+  "audio/11_ethical_problems/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "82013bff76a74544728933a36f90c162dac3a491b898c8c985290f96f2973f8f",
+    "size_bytes": 334
+  },
+  "audio/11_ethical_problems/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "050928391b6e80dff616d83eb368637d6c4782d7728d9f01895a87475482cdcb",
+    "size_bytes": 334
+  },
+  "audio/11_ethical_problems/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d5b42c55d1c950d4beebc950b571f29dabebc87facc348e9d9842362f6b3069e",
+    "size_bytes": 334
+  },
+  "audio/11_ethical_problems/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0e14284073593c67b7b05b9de6d44d1e6750ea2859dc8263825d0f7761b927f1",
+    "size_bytes": 333
+  },
+  "audio/11_ethical_problems/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "353cf8d5a150f6a793da2eb03b2f02069577a61680536440450d545dafb84fc6",
+    "size_bytes": 306
+  },
+  "audio/11_ethical_problems/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "12c5fcae6779cb5622e8adbf457f92bb9fdd04606879a7b7dae01be6a3d12da0",
+    "size_bytes": 337
+  },
+  "audio/11_ethical_problems/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "56164e3f5ea081d3a5180541f1458906000a90bdfbf55289b845deea368d53ed",
+    "size_bytes": 338
+  },
+  "audio/11_ethical_problems/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b1e1ff14ebc0f3176deb32029336fe51e585ec326823e59727180c5a1794797c",
+    "size_bytes": 338
+  },
+  "audio/11_ethical_problems/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "85f2cf76dedfeac6581439f88a2657e7c9a7b4da79fb6b9c12f4a460db83f02b",
+    "size_bytes": 338
+  },
+  "audio/12_commercial_applications/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "46de3e84ee9323fbfb0bf57699cdc526b5da4f617e535f1a66548e95421867fa",
+    "size_bytes": 321
+  },
+  "audio/12_commercial_applications/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d9402b0f07fb7739f7f60af27e1d0a22a8e2edce007d95be11fc5997ca7bddb0",
+    "size_bytes": 332
+  },
+  "audio/12_commercial_applications/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "68182db27d0883aae44b5182d4fbe09cc46c7419ada729bd6471f662806b696d",
+    "size_bytes": 329
+  },
+  "audio/12_commercial_applications/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "38a0fa01b8f7ad3551615feab9267317a277d8fbd8005fbd7988fc77f4f31c29",
+    "size_bytes": 333
+  },
+  "audio/12_commercial_applications/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c6b81ad7bc39a5844adc20436e36a12fb1545b66c54335935c1155ada5015893",
+    "size_bytes": 341
+  },
+  "audio/12_commercial_applications/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "82c571f99dc00d9b24087cc7d12309f50d52f0b0662879cbab64c4cf500a64ec",
+    "size_bytes": 328
+  },
+  "audio/12_commercial_applications/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7fc528c0b3fa97a1adfd2a45fe9cf7c42aec510976064cbad9a6c0b3f8449d2f",
+    "size_bytes": 328
+  },
+  "audio/12_commercial_applications/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "22635514102a174624d6bd03a9e28e9211119dd729b4057c72cca403d957ca7c",
+    "size_bytes": 328
+  },
+  "audio/12_commercial_applications/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a565621a91fb477bb0fb47cef71f297fca38fe03dd58e5c0ef74f1394dcc48d9",
+    "size_bytes": 328
+  },
+  "audio/12_commercial_applications/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "de1054bb82752423d165f72b2f05172c1a961a927b78b0e511903670018db2ba",
+    "size_bytes": 328
+  },
+  "audio/12_commercial_applications/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "395cf03d584f36098efef53d56eb6235f7d8eff44d22c86e95c425fd997774b8",
+    "size_bytes": 328
+  },
+  "audio/12_commercial_applications/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "bbb552981ad906cfc13aed1d9bf6648dfb78ce956cb277992ad0d26af877ede1",
+    "size_bytes": 328
+  },
+  "audio/12_commercial_applications/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "712772282452aa710faa2e2a6556b8235c081e0c9cb66ba5bea3d61306fb2afa",
+    "size_bytes": 328
+  },
+  "audio/12_commercial_applications/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "fc1fd9c4483e6229ce4e0eac83155453324b97c8216c9cc365524ca2f134fb8c",
+    "size_bytes": 329
+  },
+  "audio/12_commercial_applications/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e0c08e2e943e2e2eec95b0b52856a8fa37d29d745a4faf5833ec770d24742e29",
+    "size_bytes": 328
+  },
+  "audio/12_commercial_applications/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a7513199293e0d8df46f3181b42b47f0dfea3a2c9ab422f562b63d4ae8c63ebe",
+    "size_bytes": 333
+  },
+  "audio/12_commercial_applications/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e493734a24dfe90ae3f3a4a4b08b4bd8c3b4b461ce3f0e879225b3d182860691",
+    "size_bytes": 341
+  },
+  "audio/12_commercial_applications/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2faa8e7bcd7c9171e05b46a5dcc615f0d8b4f8d9cf4afc3fd656e2a18f7fca72",
+    "size_bytes": 341
+  },
+  "audio/12_commercial_applications/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7da10702ca07351010c9b2282406ccfc3f8eff3c878fba08661c8133f8686bdd",
+    "size_bytes": 341
+  },
+  "audio/12_commercial_applications/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a65f5a48b4996717e6abc52578e04037f63014906c5e04ae539ba00fae354f60",
+    "size_bytes": 341
+  },
+  "audio/12_commercial_applications/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "1f87aac41750cd085203fb320f33c36f51b88b2ac3b43fe51be9fa472503a750",
+    "size_bytes": 341
+  },
+  "audio/12_commercial_applications/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2c6b5eb1f4c685fcb696ac60aff9a29b7562459b87768ae6ac14ea92fb9f6c38",
+    "size_bytes": 340
+  },
+  "audio/12_commercial_applications/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6d6996ae25e01fbed873486a0dec5c17667328aa23edecdcae088de602c8dd7a",
+    "size_bytes": 313
+  },
+  "audio/12_commercial_applications/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9b1b514ac6a8ab4aca7c92bbe0482a39fd2bbe8f98c1fff9e2c900cd796780ce",
+    "size_bytes": 344
+  },
+  "audio/12_commercial_applications/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c51a028d86d82ec25c24fa661fb8e06f1996e88fb66ae22323e352d59aee823a",
+    "size_bytes": 345
+  },
+  "audio/12_commercial_applications/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d9c664ac786a51473c4d14891f34f5cfe18876d4d324c115a3082599fd21ba38",
+    "size_bytes": 345
+  },
+  "audio/12_commercial_applications/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b80688e5ec1f49a2523e4865dc647a0040034d8337fcc40b0affacdba306970c",
+    "size_bytes": 345
+  },
+  "audio/13_industry_insights/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6bf2f974ef2d9e406acf4429b6ee4ba733174986655317ea51278813e1fa0d64",
+    "size_bytes": 315
+  },
+  "audio/13_industry_insights/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "1bc3280a29992e1edfa653816e57868374a2448ded2f65dd60657a0c3e6bebc1",
+    "size_bytes": 326
+  },
+  "audio/13_industry_insights/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "546b86e3def060ec368cb9098fea6f0e0fae95295424ac5d7e94c6634ce97d9c",
+    "size_bytes": 323
+  },
+  "audio/13_industry_insights/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "00133778fe439d21b836d4bb7da4fb542f69febb4b9471adede1828760bbe496",
+    "size_bytes": 327
+  },
+  "audio/13_industry_insights/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "1d8669dd5b9026317d93ed25b2633d640d1df442104ac135cca83ffd36e10e6c",
+    "size_bytes": 335
+  },
+  "audio/13_industry_insights/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "351251133cf3573a6e84043144c749cbb8dd216e2c4b200ba69410036e6245d1",
+    "size_bytes": 323
+  },
+  "audio/13_industry_insights/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "68f4f31355f081924f3d5259934919411ee1ada6ffb1f09543bd02b168c54ae9",
+    "size_bytes": 322
+  },
+  "audio/13_industry_insights/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "969ea043881b7a3abcb0e9322ded392686f83c6291df9891642393b8da1cff3f",
+    "size_bytes": 322
+  },
+  "audio/13_industry_insights/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "49c4df770d5ade5a017319a4a58a26de3a44e54d07251563a64c30b563c705c7",
+    "size_bytes": 322
+  },
+  "audio/13_industry_insights/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "afda1873709f6cb8714a899e778735aba3fdc2b12bbf853fa3c2637c87400d06",
+    "size_bytes": 322
+  },
+  "audio/13_industry_insights/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "88eccdd3b2d53786b8238a9f691a64441e0c07fc3f2410f1184821ee22adff06",
+    "size_bytes": 322
+  },
+  "audio/13_industry_insights/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0181530e9825b6b0dbb0fb1701ae8d302cc8074c3e0e59304f60fdf11a3fd0c4",
+    "size_bytes": 322
+  },
+  "audio/13_industry_insights/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "acc26d38178fe8af695848dc4fbe01e33e682493c74c56522a4044b23c98af04",
+    "size_bytes": 322
+  },
+  "audio/13_industry_insights/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2fee095458352e1127fa86abf629c34ad05481a731890ac5d047013ede12c04b",
+    "size_bytes": 322
+  },
+  "audio/13_industry_insights/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f0139f00d5a81fbfd1c0596e1e8c36a5b53fe0432074f14d7ebef2e17c570826",
+    "size_bytes": 322
+  },
+  "audio/13_industry_insights/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9deb2def11cc01da0e00db93c6226f24672f12f386b0e02e26e0623ef4b0a562",
+    "size_bytes": 327
+  },
+  "audio/13_industry_insights/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "070720a0946ff7d46905bf32bb4e833224e12ffd9af63c655057f33d1510ea63",
+    "size_bytes": 335
+  },
+  "audio/13_industry_insights/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3316678ab9f0252094e7f43038516500354dc54172eafd4b5d9657bbef53f02f",
+    "size_bytes": 335
+  },
+  "audio/13_industry_insights/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3d4dcfd7aac7dc945fb6967b5fa3743c4d02cd70d7fc6a527502021fa9a51c42",
+    "size_bytes": 335
+  },
+  "audio/13_industry_insights/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3ff232c7c2fc93b96c64ad5508a800e1ba923886d06effce929a71a3a1c0bafc",
+    "size_bytes": 335
+  },
+  "audio/13_industry_insights/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0f25d19f22490e59482bf8a4da5433f385dd8757d755f36861dab25b5f807fac",
+    "size_bytes": 335
+  },
+  "audio/13_industry_insights/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a4277492511e1264d5066dab03b5950cfef53a590abb7f357bc1a831c4be0db8",
+    "size_bytes": 334
+  },
+  "audio/13_industry_insights/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d16f8a104b0877c5f22dbd08d595fb8e65e1ca633f9940e740211dedfe875b05",
+    "size_bytes": 307
+  },
+  "audio/13_industry_insights/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9edfa530d6e7bc8a250fb5f4ee0477a80742a242f8685433b6c35e1206db47e7",
+    "size_bytes": 338
+  },
+  "audio/13_industry_insights/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5073daf502743bfb329c08dc0129f7467304423c736a9f0b72ebf8b41559cc93",
+    "size_bytes": 339
+  },
+  "audio/13_industry_insights/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d1edeeb9cc35bbb13118c0174bbbb305ae16d29c087ffc539e62b07cf717c2a0",
+    "size_bytes": 339
+  },
+  "audio/14_synthetic_data/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0a32967d698a1864a4def7a9324f239e41abfb9e2d5082e5887c884895bce576",
+    "size_bytes": 312
+  },
+  "audio/14_synthetic_data/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "cb107b18fe2d6d971bcf376b3292139b29aee347de979030ed21ff83ce55a29d",
+    "size_bytes": 323
+  },
+  "audio/14_synthetic_data/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ee9de3d67dd7fe4e385d1c48d73f09fbd46b6faa0b7a5672344bb985337525e4",
+    "size_bytes": 321
+  },
+  "audio/14_synthetic_data/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "cff802a6b4bb9d3623e362c3debaa44c206596d5d74f67d166817a6355340b0e",
+    "size_bytes": 325
+  },
+  "audio/14_synthetic_data/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "22a33de13b24b2a2569bce78b3097938c01ca51dc70addf27a836d830577c6d9",
+    "size_bytes": 332
+  },
+  "audio/14_synthetic_data/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b25e7752de7c7973068341a604f8ac80c49d1bee50b9b1ea89cdf641d5541b75",
+    "size_bytes": 319
+  },
+  "audio/14_synthetic_data/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4f062252524dd12bc4141b0ec6eb7ccd32984494f24db5b41f1c60db971d15eb",
+    "size_bytes": 320
+  },
+  "audio/14_synthetic_data/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "873f68513b7df6bb0f967423be7787384155b8e514506bf5d6e906985ddc0fd9",
+    "size_bytes": 319
+  },
+  "audio/14_synthetic_data/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d03a66d783dd98190db668c0f809427f93bd7a3d4a64b410b327bc44f5dba52f",
+    "size_bytes": 319
+  },
+  "audio/14_synthetic_data/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "1353a1d2d9eb8a5f47a55f34403af72e9bd3bdfeb9df05aaab89ababc33f5757",
+    "size_bytes": 319
+  },
+  "audio/14_synthetic_data/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8adb914e1fa09efed323081153913d5dc89bca7d436d541dd32a602361c5f90b",
+    "size_bytes": 319
+  },
+  "audio/14_synthetic_data/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e789dd261438d5a963152a41ddb05847b8d7f657d9fef812dad06b818ff28d31",
+    "size_bytes": 319
+  },
+  "audio/14_synthetic_data/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f0e49633ff1e8edf02de739fe763eb5f0cd588b6c39570ab2b24edea381ffd1b",
+    "size_bytes": 319
+  },
+  "audio/14_synthetic_data/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "66cad0a98834603b2aa8edf64d05e6ede4e3327180acc9ecded92353c2385dd8",
+    "size_bytes": 319
+  },
+  "audio/14_synthetic_data/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ffaccea7056e3a535a4d598ec4d007d91e10ba9ab58068bba123232b58181990",
+    "size_bytes": 319
+  },
+  "audio/14_synthetic_data/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f602993d5851874fb4421abc5e35fef47c8547b4a153ca18a4f74e2fe9aa57fb",
+    "size_bytes": 324
+  },
+  "audio/14_synthetic_data/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9e6d3da9f9a284e0fe935fa012ecef703a3642358d5433e2310d7a984746a522",
+    "size_bytes": 332
+  },
+  "audio/14_synthetic_data/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "40e92846e4994539bec5929273525d27b1216cabcd306d3efa27e02215236766",
+    "size_bytes": 332
+  },
+  "audio/14_synthetic_data/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3f69df0a10e60e635f140ea876b157b92eab2e6e84903521afbbb60fc6afaaca",
+    "size_bytes": 332
+  },
+  "audio/14_synthetic_data/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "48cfd117ef33d6407cb16cf15ea2599591e3d2cc32081ed3938443d322f02500",
+    "size_bytes": 332
+  },
+  "audio/14_synthetic_data/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0c6a94914d84825a40cad37e6e9938ea77a4355653d1b4ce250044bc7407f7d8",
+    "size_bytes": 331
+  },
+  "audio/14_synthetic_data/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ed9f69e5a02dd220fa36d7a1ef31028b6cdad0303c3e59bc9ba3a34a517f08ba",
+    "size_bytes": 304
+  },
+  "audio/14_synthetic_data/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d23ab212825500c0c695192c410d0e4dad4ca2606c13ef7bdafb5e37d6160496",
+    "size_bytes": 335
+  },
+  "audio/14_synthetic_data/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5c866095cd3fb5df88f8934370fb4419a203bdd86988423d03779174b479e144",
+    "size_bytes": 336
+  },
+  "audio/14_synthetic_data/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "78aa0f6aa329e8fe28e58df8d4ad5953aac7f9ee3c7b5840736e0b5f20ffa6f3",
+    "size_bytes": 335
+  },
+  "audio/14_synthetic_data/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ad859fba363a46618d3531859ea7ca7fb72a9a7e2a7e590af2869b9b2c6adfc5",
+    "size_bytes": 336
+  },
+  "audio/15_whats_happening_at_neurips/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c23e666364849b48ab5d22fd1caf8f0c5b39acd0caedacb17762f245773dcec7",
+    "size_bytes": 324
+  },
+  "audio/15_whats_happening_at_neurips/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "33bf23effa0a9a89a0e3f65457ad952cfadba296ec267715582dc070dda91fa6",
+    "size_bytes": 335
+  },
+  "audio/15_whats_happening_at_neurips/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d621b81ad0a33e19ced5d6441d14a4ce0cbf8011aca88f8614c072ada17516c5",
+    "size_bytes": 332
+  },
+  "audio/15_whats_happening_at_neurips/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e1875d0dd4b3085dd3ee8e0be06aa8aa75b3b1719c2835433ef44c6b6159c1b9",
+    "size_bytes": 336
+  },
+  "audio/15_whats_happening_at_neurips/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "48943803337da006fb4c04a3e00c39a8216e12ae36455c62bf4ec6670d63d5fb",
+    "size_bytes": 344
+  },
+  "audio/15_whats_happening_at_neurips/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "928709cdee5a016fc5381d8cb380b6808c514e60f60f64b268077074789c45e2",
+    "size_bytes": 331
+  },
+  "audio/15_whats_happening_at_neurips/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4c0b9cde0eafe2c5b822152a76a24530116d4700a394aee6a2ad53d4b9457543",
+    "size_bytes": 331
+  },
+  "audio/15_whats_happening_at_neurips/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b2c4bd413e3f2cd3cef7189139f2f2e24f0a0da66d6b9ef9b3c94b06f51b38b4",
+    "size_bytes": 331
+  },
+  "audio/15_whats_happening_at_neurips/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "033de3291f7e779ba7a61d32c68cec0731a5304e361fde102191d9802c4e25dd",
+    "size_bytes": 331
+  },
+  "audio/15_whats_happening_at_neurips/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4bc5417daa2337042a1ff3cb61239350801fcb32cc0b5bd1a84d0e1b8ae62090",
+    "size_bytes": 331
+  },
+  "audio/15_whats_happening_at_neurips/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "dda747a2e68923004a62df23464d9accccf489d05a0ea7d36dc69660ff4708ba",
+    "size_bytes": 331
+  },
+  "audio/15_whats_happening_at_neurips/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "057677f180cb9fb58edb9969f17273f5e61c2bc1d1a29d45d313bc2f4893170f",
+    "size_bytes": 331
+  },
+  "audio/15_whats_happening_at_neurips/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "253dea0b30e359818998ddf5174e1d8e1231bff2587d8e196fdd77a74ceb6727",
+    "size_bytes": 331
+  },
+  "audio/15_whats_happening_at_neurips/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c7f2abf85e21c43e708c849361f2e6eb882adafeb74fc74769d072f655b289ce",
+    "size_bytes": 331
+  },
+  "audio/15_whats_happening_at_neurips/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b2d4240031aed47a44c1bccffa51037324a3adfb74c3ba0c2f6fc85b4f9433eb",
+    "size_bytes": 331
+  },
+  "audio/15_whats_happening_at_neurips/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e23289f777e2e99f79c1ad101f345ec88a18a8af8e0c5606ce463d3a35abf0cc",
+    "size_bytes": 336
+  },
+  "audio/15_whats_happening_at_neurips/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "1bea6a2f2ec3f2640025706993dcfc0de242870aa114f83540fcc82fde298c29",
+    "size_bytes": 344
+  },
+  "audio/15_whats_happening_at_neurips/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "44fbd95512c6ff4ff3b272a267c29bd159208bead9bc397e17443c606259f089",
+    "size_bytes": 344
+  },
+  "audio/15_whats_happening_at_neurips/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7dd8ba454ac973c514176cdcf739b4890b6f57de0cd9960da9ad672a20c6a320",
+    "size_bytes": 344
+  },
+  "audio/15_whats_happening_at_neurips/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f602bfdf4ec0c270af511f5c67f4c7bbf985acf8b9e8f3b1eb058c71847a2baa",
+    "size_bytes": 344
+  },
+  "audio/15_whats_happening_at_neurips/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8bf42408d1b67f3e4f8b83f02b76e898ab8740979ff0dc8bbbadd9a56937836a",
+    "size_bytes": 344
+  },
+  "audio/15_whats_happening_at_neurips/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ebb735b0f1c5d1193b7dfd939481d444abe0ef504a1da15536e9b977c2608a43",
+    "size_bytes": 343
+  },
+  "audio/15_whats_happening_at_neurips/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8359b89047a9b3b5ef9fbcc879a8735d0622587a44bc73ce588f518fe397df2c",
+    "size_bytes": 316
+  },
+  "audio/15_whats_happening_at_neurips/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8c8fb477f72fafe7f7151ed7cac1ff70cb3d9ba0b0c53f2bf2ffc4589cb605f2",
+    "size_bytes": 347
+  },
+  "audio/15_whats_happening_at_neurips/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "707a31c98ac3c56a666571a01ae600a716a69908011990b3c03dab06adbfa302",
+    "size_bytes": 347
+  },
+  "audio/15_whats_happening_at_neurips/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6092b80359d6aa2bc6e69733ae62046d470969f3ffc9692318403d88b362a757",
+    "size_bytes": 347
+  },
+  "audio/15_whats_happening_at_neurips/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4ecf5f1a33d433bf2beda96fbc431e70983b7db67ab29ca9df6757089ccfc3b2",
+    "size_bytes": 347
+  },
+  "audio/16_neurips_awards/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "47d19baa2d2656bdc238a3ff21869d0f2a02282aa4d51b3b27403198a1051541",
+    "size_bytes": 312
+  },
+  "audio/16_neurips_awards/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f5a9acf15598512a48433341cb01b949b049f040970f758b4d423c2e0997cc5a",
+    "size_bytes": 323
+  },
+  "audio/16_neurips_awards/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "bdf30dcfd57a4577c7bba85c39d3f25231d124f178ca074da5c42488849e7770",
+    "size_bytes": 321
+  },
+  "audio/16_neurips_awards/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b9fee21273d08a654c31c8b9d341b9348817d8bd58ce26b074384b55f7113b35",
+    "size_bytes": 324
+  },
+  "audio/16_neurips_awards/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "cd3bfc1c8c7c3caae4cce6a46ddea298316e55e44b7a91e4e968f7f7c4cedbb3",
+    "size_bytes": 332
+  },
+  "audio/16_neurips_awards/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a20d85083de09ac15f71b15f940f69769e0926af71d9187301716be47a23e7a4",
+    "size_bytes": 319
+  },
+  "audio/16_neurips_awards/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9368d3306c10991a7f949e044544fcb819bc2a55ff90949296511160cc541725",
+    "size_bytes": 319
+  },
+  "audio/16_neurips_awards/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "45015beefaeb12f997c8d81c7107606d4fa12add92933cbbe0d3012bc1f7f69d",
+    "size_bytes": 319
+  },
+  "audio/16_neurips_awards/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ac02ad36a49fd5fd79b25c93fc621bee550bdba19d5985d5fc71c9a431f3240f",
+    "size_bytes": 319
+  },
+  "audio/16_neurips_awards/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "93a75ae83f67902126fb93fe196bf3a303251df8824527d78afabb555010dd0d",
+    "size_bytes": 319
+  },
+  "audio/16_neurips_awards/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e3e016741dfab26694cf2e4a3720dbb6f3f11bba17f4b541de7b94e81950529b",
+    "size_bytes": 320
+  },
+  "audio/16_neurips_awards/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a59e1f77b8c2903092aea106b85cb8a903df155db3fec6cb7f86498d63842a32",
+    "size_bytes": 319
+  },
+  "audio/16_neurips_awards/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b1d8d43c3ff9ade7b63bb27b3f13bb605b56b46069ce2337f541f766c03ba46e",
+    "size_bytes": 319
+  },
+  "audio/16_neurips_awards/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ddea84fa98e6fb91a037c72a9c4b9e292a73eedc145b7d8175b106f880ef94b4",
+    "size_bytes": 320
+  },
+  "audio/16_neurips_awards/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ef20809fabd2561a6b11f689eac3aac36c077f4daa1cc2c7ea90f639bf87394f",
+    "size_bytes": 320
+  },
+  "audio/16_neurips_awards/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "45cb0f3ff6822f5c08d648aea533c9a1cfe69b09bbcac80b804b2eb57331a6f6",
+    "size_bytes": 324
+  },
+  "audio/16_neurips_awards/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "1cb9834221fa697ffacd000f22380797ed5ddccbf1076dc0fa0b1ad9b6bac18c",
+    "size_bytes": 332
+  },
+  "audio/16_neurips_awards/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a57df0e067cca64de99509031ee39809eecd0f82e5c64a4c568cec1a6729eadc",
+    "size_bytes": 332
+  },
+  "audio/16_neurips_awards/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "8a38761edb7c0ec8d286e50fed52db7e36ff56dbed8c7e57fd0f12401efc8ffb",
+    "size_bytes": 332
+  },
+  "audio/16_neurips_awards/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3f0b302a794eb40b6c2986bdf213d77d41165f1e4ebef31b73ed311d52a9fb2b",
+    "size_bytes": 332
+  },
+  "audio/16_neurips_awards/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9757e8149a7ee1839d5ff796b4da766412a7253b028fc7e08f67c25a8e77e49c",
+    "size_bytes": 332
+  },
+  "audio/16_neurips_awards/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "cd467763f4fb89d57bf06879f2a09c7452d3b091c70e9dc3fe11327003762917",
+    "size_bytes": 331
+  },
+  "audio/16_neurips_awards/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "fa33369cdf883dd353b8cdaddb76d016980145c89972d8e9c908b6b6025ea00b",
+    "size_bytes": 304
+  },
+  "audio/16_neurips_awards/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "405a3807423ce30353f218ce9715d150f9c4c38047becb0dbd2ec88658dac01d",
+    "size_bytes": 336
+  },
+  "audio/16_neurips_awards/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "97d90dd5a30635dfe4873e69d1fc6a57ccb1277643cfbfeb88e2e3dec3cb0d24",
+    "size_bytes": 336
+  },
+  "audio/16_neurips_awards/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "efcd80ba81bee9a1f8a7dac216eca08f9d5b10f2333f896da224d5d84eef4531",
+    "size_bytes": 336
+  },
+  "audio/16_neurips_awards/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "62af5b9e6e5f34eb8dd2137b414d3e65b9986090064c66294e34ae725c6a19bc",
+    "size_bytes": 336
+  },
+  "audio/17_llm_scaling_laws_efficiency/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "908b2ebbb2f6fd3fdb2a401c90efa65915b5aeecf8a83772c5cbaf86f7fb0294",
+    "size_bytes": 325
+  },
+  "audio/17_llm_scaling_laws_efficiency/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9be2c605bbae7298cb204f857a10a2f05133c49807adfa4f1639431f0e36b556",
+    "size_bytes": 336
+  },
+  "audio/17_llm_scaling_laws_efficiency/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7f51c61b4c5acf42a27e32e566f8b7bdb5dfedaf6e7c661f3e6a8317952f1b95",
+    "size_bytes": 333
+  },
+  "audio/17_llm_scaling_laws_efficiency/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "addcbf79e23ca4478bd85e0c1b3e51ab0e8c628709ccb8d60a9147f3e37cdc6c",
+    "size_bytes": 335
+  },
+  "audio/17_llm_scaling_laws_efficiency/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6cb7bfa067c2089cdfeb4ebb65cb049382b12ef256445ca30f2f30b0bb1231b3",
+    "size_bytes": 345
+  },
+  "audio/17_llm_scaling_laws_efficiency/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9fd17520692149de4c61c4ada04f56c821c3471fcdb5daa15d2373f5577f01e1",
+    "size_bytes": 332
+  },
+  "audio/17_llm_scaling_laws_efficiency/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e0064722b1e4050b270a569c76f126d1facbbf861a02a72e96935fde21606cf8",
+    "size_bytes": 332
+  },
+  "audio/17_llm_scaling_laws_efficiency/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ca2a8fc9c421f7b6e624b2d0dd26bd6c026b55b83875f00c7978a2928d5fc5b5",
+    "size_bytes": 332
+  },
+  "audio/17_llm_scaling_laws_efficiency/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3deda7ce4819824a8feab4fdd82bd4aff1a0fa9c1f23837a40e57f348e6ad7d5",
+    "size_bytes": 332
+  },
+  "audio/17_llm_scaling_laws_efficiency/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4abde66035bfb7f3d164ff01f5f241a74effdd342a82d361c6c7b780ca47336a",
+    "size_bytes": 332
+  },
+  "audio/17_llm_scaling_laws_efficiency/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "821e1b78f9cd0a2f1d67be1c9163e2949fb14fdbbd1e54643f3b78da678e7ade",
+    "size_bytes": 332
+  },
+  "audio/17_llm_scaling_laws_efficiency/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "fe72015275afcb1ce251ac9e4a83bca9f912b558055154721bfdda820ca96f1d",
+    "size_bytes": 332
+  },
+  "audio/17_llm_scaling_laws_efficiency/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "06823b3f129251f46005f528c194e32babbb9d9aad1db6060c63936a36f05f73",
+    "size_bytes": 332
+  },
+  "audio/17_llm_scaling_laws_efficiency/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "08fd87095cd93c5d6a335710cbe86ee38e47b36ae08464563a54129d95482a54",
+    "size_bytes": 333
+  },
+  "audio/17_llm_scaling_laws_efficiency/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2438abc09833d5dd437ca55d8977a75157b8cd466a043d193426d1c475804e58",
+    "size_bytes": 332
+  },
+  "audio/17_llm_scaling_laws_efficiency/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "afde8fed29d4bc89882eefb63f8d5948b8ede132ab467837f33df49f67cfe9fe",
+    "size_bytes": 337
+  },
+  "audio/17_llm_scaling_laws_efficiency/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2ff58be45b7c272e92cdfd280c8df8a99a5d7f92eaffdce9a2ee03d49441b671",
+    "size_bytes": 345
+  },
+  "audio/17_llm_scaling_laws_efficiency/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f0c537ea7b5b67c8a6af2205a09692b36211dec6a838657d767cbbce1dc41b46",
+    "size_bytes": 345
+  },
+  "audio/17_llm_scaling_laws_efficiency/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2b3f02afeaa6ab66bc0759e5693ad4a47add5cbe752c3c3d5414daee3e5eb5b0",
+    "size_bytes": 345
+  },
+  "audio/17_llm_scaling_laws_efficiency/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ea6ba010a656803220754cb5ebfaaadeb44127f5fd1d1121f4b53245a031e1bd",
+    "size_bytes": 345
+  },
+  "audio/17_llm_scaling_laws_efficiency/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b586f1613bf3dc3809cc1b5e3ea15e67877b7a731a146d154f84850408348ebb",
+    "size_bytes": 345
+  },
+  "audio/17_llm_scaling_laws_efficiency/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "eb21342eff0e855335b9c184578a72b69aac5aa1bf712ee154d78ed52702c159",
+    "size_bytes": 344
+  },
+  "audio/17_llm_scaling_laws_efficiency/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "21a570f52a0e9d49130e6f0a157ada9628da2d6c39e64042ff574fcbdb7231a9",
+    "size_bytes": 317
+  },
+  "audio/17_llm_scaling_laws_efficiency/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "71331dde79caa8ffc3fe99882f49fb152e8d158130f3128ce7d6a6fc40930254",
+    "size_bytes": 348
+  },
+  "audio/17_llm_scaling_laws_efficiency/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9de2e8a287a84415b6fad3d4d1279a46a8dd8b105d91764841503c4363b953a8",
+    "size_bytes": 349
+  },
+  "audio/17_llm_scaling_laws_efficiency/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3a73221a5aefa540c2a1fb30f4697304e43c010fa716393e2c9c574042d4efa6",
+    "size_bytes": 349
+  },
+  "audio/17_llm_scaling_laws_efficiency/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e724a560311fca7ef2ec6180256c98361e8fd11e8b3b74bb2fc394a5f49587ef",
+    "size_bytes": 349
+  },
+  "audio/18_agentic_ai_autonomous_systems/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b78f601bd4db8b8ca13694764d81a06d824eebab6c8a455b9ed6ea2b067ecd3f",
+    "size_bytes": 327
+  },
+  "audio/18_agentic_ai_autonomous_systems/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "db5da94a34769d40d6f811821755599cb3b3c342707f1b48e8ca3a142bb3aca8",
+    "size_bytes": 338
+  },
+  "audio/18_agentic_ai_autonomous_systems/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "405dfd1481f21645c4956af5abe3c14d94d57f132535ed6197d55392a3b3ce95",
+    "size_bytes": 336
+  },
+  "audio/18_agentic_ai_autonomous_systems/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c2bbd333426457e9e282abfc51740129ff026b7b5118c064797dc4fd32a0df89",
+    "size_bytes": 339
+  },
+  "audio/18_agentic_ai_autonomous_systems/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "07cb674f5f0c632c1391717d1a6c852429e194b90ffe7a7fb6e8e3e078801585",
+    "size_bytes": 347
+  },
+  "audio/18_agentic_ai_autonomous_systems/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "62f6601408564fc9fc3e9b14eeb7660127a8b0b363b6435030a8d66613ca7f3b",
+    "size_bytes": 334
+  },
+  "audio/18_agentic_ai_autonomous_systems/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6068f41a39a541bb57d7d94599b5a1221e591e0c59ceebbff3915806cf2b015f",
+    "size_bytes": 334
+  },
+  "audio/18_agentic_ai_autonomous_systems/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6fffc806e3decb2808609e9252ad0082a384f4638b194d35d48480e07088b937",
+    "size_bytes": 334
+  },
+  "audio/18_agentic_ai_autonomous_systems/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "182d0cdbd8d45c16d327841e36fb761a497bf4c3e1b44bd7efefd1a5f1cb09ce",
+    "size_bytes": 334
+  },
+  "audio/18_agentic_ai_autonomous_systems/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5105630f63288ba71c17d7150a18e5b44e9e34894c78e992b1013f46a665f44d",
+    "size_bytes": 334
+  },
+  "audio/18_agentic_ai_autonomous_systems/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "646a8560816a43c2ee508a93357cd5db8e257bd6e431a75e27aeca8162d47e1f",
+    "size_bytes": 334
+  },
+  "audio/18_agentic_ai_autonomous_systems/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3ca5993cd550d8aa30fc9db7b5c177b74d2a099851a1226207b9e5f0b4a9f79f",
+    "size_bytes": 335
+  },
+  "audio/18_agentic_ai_autonomous_systems/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "feaedf5e7b7eec9187e50dfa7cfff0a36b8dad6c118bc346a31c8f45fee33b55",
+    "size_bytes": 334
+  },
+  "audio/18_agentic_ai_autonomous_systems/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2710b8e225d93915910d9f8b3daab2a41d11a779a212f9dd788e7fcdd7aff8a7",
+    "size_bytes": 335
+  },
+  "audio/18_agentic_ai_autonomous_systems/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5a10e16c4c898ce398680635a02fa00d466f3e5c31d39d804d22ccb52b3aedb9",
+    "size_bytes": 334
+  },
+  "audio/18_agentic_ai_autonomous_systems/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c6f56db73bf4afcc14cc9687ba98021621706f174180791f6881112b14b900dd",
+    "size_bytes": 339
+  },
+  "audio/18_agentic_ai_autonomous_systems/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6a0bd67b92199f5368d3751af979bdc311d34595640f77c4f856ad6a283949a5",
+    "size_bytes": 347
+  },
+  "audio/18_agentic_ai_autonomous_systems/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "9fe2eeaf7052cd91b82e5907675e89cf8fbfae91f592fcfbed73ca33dd179cf0",
+    "size_bytes": 347
+  },
+  "audio/18_agentic_ai_autonomous_systems/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "24cc6207b3546249c491ffad811a5dc91ed93bd712893d2a062966519656c303",
+    "size_bytes": 347
+  },
+  "audio/18_agentic_ai_autonomous_systems/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ecc8b252fef4c3db3f90c0fa861d3239a8b31c0acf61c2ad5aa1a9a2adba1e43",
+    "size_bytes": 347
+  },
+  "audio/18_agentic_ai_autonomous_systems/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "1d0f1050bdc472819596b547a1bac472d1c70508fa2861d4da97d32d1da22474",
+    "size_bytes": 347
+  },
+  "audio/18_agentic_ai_autonomous_systems/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "34115ed8aba0f55ec41ce061a47bfc150e5f5683996c604e91566e359bc66fb3",
+    "size_bytes": 346
+  },
+  "audio/18_agentic_ai_autonomous_systems/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "17e0ae100c7d170d00c4de7816594d9b8c116645c892440ed17ecd4bc1519e51",
+    "size_bytes": 319
+  },
+  "audio/18_agentic_ai_autonomous_systems/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4364701d2d153efba82994bdce00171dac86acc4c718e4302864332c3a2095b3",
+    "size_bytes": 351
+  },
+  "audio/18_agentic_ai_autonomous_systems/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "09d924a5a6493139989e964c4c703024579cd9e448b5c655e814df44837b8146",
+    "size_bytes": 351
+  },
+  "audio/18_agentic_ai_autonomous_systems/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b55bf4d3b26629fe682f6aa1293901f2636822314a006cbb139d9fccd4788afc",
+    "size_bytes": 351
+  },
+  "audio/18_agentic_ai_autonomous_systems/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b4eff8a94f18d6fb2c5c962f9314db4ed37ab7344ce7a91385830d7fa59767d7",
+    "size_bytes": 351
+  },
+  "audio/19_notable_quotes/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c1eed907a476984cb2e8a9b0f9a795328d6ba9e72c6529a42ea8ef9f8a369c4f",
+    "size_bytes": 312
+  },
+  "audio/19_notable_quotes/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e9bdc8afdacda055dac3a7bf149fb64a8c164b55d12a0dd75c7b27136f8ea875",
+    "size_bytes": 323
+  },
+  "audio/19_notable_quotes/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "4628388ecd91f056de4deb4b5792b2eac485bb31dde7458357ff8334d1c74a9c",
+    "size_bytes": 321
+  },
+  "audio/19_notable_quotes/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "31c5bd12499570d46a216d2a9dc5ab43fdd0bbc8be281963cf748af726ab8d65",
+    "size_bytes": 324
+  },
+  "audio/19_notable_quotes/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ac8769ed75321de7ad174c16dd223a087c1376f8636ee044e91e6f781aca3ef0",
+    "size_bytes": 332
+  },
+  "audio/19_notable_quotes/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "178f8cb0082a736f3284baba82a3ad23f24bcd99624d9b780f2f49a434e34efd",
+    "size_bytes": 319
+  },
+  "audio/19_notable_quotes/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c0690bb2bc03e5865a7fb92a59412ff5cb133421085df9759f0a80204ce23d83",
+    "size_bytes": 319
+  },
+  "audio/19_notable_quotes/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a23ba46cfcac256b138aea354a3bb528987cba7dc5d8057a15fcd9ab34074372",
+    "size_bytes": 319
+  },
+  "audio/19_notable_quotes/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e1479cbaca6dbc5e39408fe53657a0a365f6b3c94b9f12283a9cd748ef24187d",
+    "size_bytes": 319
+  },
+  "audio/19_notable_quotes/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "be68935dabfa8f0ee0da7f1c5550a32947c0a32d5af9e4201443935e1d4e2d23",
+    "size_bytes": 319
+  },
+  "audio/19_notable_quotes/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "684e0225a685f859bfa1d39c9d131587ad60b57c8ec0b36bed76605d4e3f3b54",
+    "size_bytes": 320
+  },
+  "audio/19_notable_quotes/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "978bf87b8e5ded72658df486d4c3f55a21d284e01ade98b92453a8c7490d1e72",
+    "size_bytes": 320
+  },
+  "audio/19_notable_quotes/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "aeba835dc8a6466f4a48647dc9a5609fbd829efd6784e67a8f2435ea650e2bf8",
+    "size_bytes": 319
+  },
+  "audio/19_notable_quotes/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a6222e807b4791c1c866b22e303ecc32dcc00c48cf1b819803f0fceb7989918f",
+    "size_bytes": 319
+  },
+  "audio/19_notable_quotes/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "cea0280e1e4c7d82c81ef51adfb7c9791f93311bd4e9814ea7668c0c8af1f57b",
+    "size_bytes": 319
+  },
+  "audio/19_notable_quotes/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "3fd7b6c0b479c9afa2ee5de6b8ddd1d050308a3d39138f11108a01f048fff7ea",
+    "size_bytes": 324
+  },
+  "audio/19_notable_quotes/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "30852413d8053619987e470a90176a71415160036de626293f0321b6fb40b1c7",
+    "size_bytes": 332
+  },
+  "audio/19_notable_quotes/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c829172611aac791067ddf54965c0564cadb0d637f1defef8c86f9eb8fe8883a",
+    "size_bytes": 332
+  },
+  "audio/19_notable_quotes/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "6e8223d71b1f5533fab9c091fbae952a39576f5ec994674ef73eb1a465075748",
+    "size_bytes": 332
+  },
+  "audio/19_notable_quotes/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "599d13864e8910a47c7437cb1590900b20149aa53c1541404d1dbb8e966c973d",
+    "size_bytes": 332
+  },
+  "audio/19_notable_quotes/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "af401d52394e9dfc5bf570b6568685e69261ae65eeafb32e15a11f7b648bc512",
+    "size_bytes": 332
+  },
+  "audio/19_notable_quotes/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2c904a00b65f4a468b4d0307b4b5526a1e8846371d33ad5e498f148c2ac59272",
+    "size_bytes": 331
+  },
+  "audio/19_notable_quotes/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "0495dce016ee1ba95025d0185367ab3020e1e827f7a439176047c16f92a18ae5",
+    "size_bytes": 304
+  },
+  "audio/19_notable_quotes/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "f097ff88cf084311ec4b7233cf42ca3a388fa7cda775a2dda7299d746ee0f8ea",
+    "size_bytes": 335
+  },
+  "audio/19_notable_quotes/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "ed29865c7205e00e557c8330a7c7452d3492ef813ff40607700f07962c4ac433",
+    "size_bytes": 336
+  },
+  "audio/19_notable_quotes/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "dcaa0120b626f1b2f0e276a72889b9603fa9ad8cb2919c3aca1770e8713e5abf",
+    "size_bytes": 336
+  },
+  "audio/19_notable_quotes/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d2c4e94ae211a395107bb7d8e5d81dff13d985f88f23769155450c618ca5c140",
+    "size_bytes": 336
+  },
+  "audio/20_small_language_models/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5fdc848162cfbf6a87a1d88cc5381338ac1be9b77040502c7f59615db77ef75a",
+    "size_bytes": 319
+  },
+  "audio/20_small_language_models/focused_podcast/metadata.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "26ae43c3b1387fafcf3ef4f123789ffce1ca321bbd0ba85a40166df0c42de3c1",
+    "size_bytes": 330
+  },
+  "audio/20_small_language_models/focused_podcast/script.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "5c82019a20a296119c39db9f3caf3577b19b8cecb4dfd773053ce9031bc56031",
+    "size_bytes": 327
+  },
+  "audio/20_small_language_models/focused_podcast/script.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "63e91b4349d675ba63f795a6db5d86a7766022ac13e75b5297bc9bc24ef765d7",
+    "size_bytes": 329
+  },
+  "audio/20_small_language_models/focused_podcast/show_notes.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "476790b232b2d13daf118bc0332f86a34dbf9cc04fcf45dcf7d98f0822eaedf3",
+    "size_bytes": 339
+  },
+  "audio/20_small_language_models/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c049e4b60815994e9f34605b88b41eed287d5fcb2e0560b4018d52c65048c08a",
+    "size_bytes": 326
+  },
+  "audio/20_small_language_models/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "de142b5a3fd22a1acbb3db0f5d53f26668ba7ba858fdff7cf52fbe5676e4a38b",
+    "size_bytes": 326
+  },
+  "audio/20_small_language_models/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "c7d374aac6a8976925c132286955f61d4f0b4142a8eb3b58d05b7ce802b0ad39",
+    "size_bytes": 326
+  },
+  "audio/20_small_language_models/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b337e0260f0d23c547915bade9b4914cf1b66354a6003a82458166d98d09abcd",
+    "size_bytes": 326
+  },
+  "audio/20_small_language_models/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "74a5ccab4e75bfaadb61da34974797e1c8a0dc3abf669b8a51ce61e690eb647c",
+    "size_bytes": 326
+  },
+  "audio/20_small_language_models/frequency_runs/run_06.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e43c9039be45edf47e9dbbd4af34fa0a4f52c17a22a417d6366eab45b13796c3",
+    "size_bytes": 326
+  },
+  "audio/20_small_language_models/frequency_runs/run_07.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "7742c4fa107092b053e9d7773a82232086ae1145dbaf84f8b7ec9d72bc6d7ba8",
+    "size_bytes": 326
+  },
+  "audio/20_small_language_models/frequency_runs/run_08.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "275ec2210cd64363fad324e297e331627ab86f4c7fff3cff1a501a0a9ccd52b2",
+    "size_bytes": 326
+  },
+  "audio/20_small_language_models/frequency_runs/run_09.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "a171863f3b40f5a94550679a28fb09c8df27e4d3b391ff133ac0da8f16ef70b9",
+    "size_bytes": 326
+  },
+  "audio/20_small_language_models/frequency_runs/run_10.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "292942f7f75d0acf340c72829a7a64fc6572094a56cb31d891ce76a52e47c87d",
+    "size_bytes": 327
+  },
+  "audio/20_small_language_models/paper_ranks/analysis.md.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "939b1ccc4d990004e07b89f3289ffda3247f94b9564842b4210048e17c83829f",
+    "size_bytes": 331
+  },
+  "audio/20_small_language_models/paper_ranks/frequency_runs/run_01.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "b136a9b7f119c1a86abcf9084fbae6f1c14cc2173fcd5ba2ae92f3a1cdb19928",
+    "size_bytes": 339
+  },
+  "audio/20_small_language_models/paper_ranks/frequency_runs/run_02.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "df540016117fca6817a2e405cc4d2913414224022d987f3006c30fdbff6e534b",
+    "size_bytes": 339
+  },
+  "audio/20_small_language_models/paper_ranks/frequency_runs/run_03.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e8b89decb8e19be8d50d2b68b66a1806c381f862f2079caa4a85ee004a82ef9e",
+    "size_bytes": 339
+  },
+  "audio/20_small_language_models/paper_ranks/frequency_runs/run_04.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "136832a27bd86c80a6e1eff20389c636a5b7cb8b3dcfce06994a5d3580ed9844",
+    "size_bytes": 339
+  },
+  "audio/20_small_language_models/paper_ranks/frequency_runs/run_05.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "62d76759d9a97f977e274bd3cd98791a7651e3fc104cc0453565cb2bc34eb3ac",
+    "size_bytes": 339
+  },
+  "audio/20_small_language_models/paper_ranks/ranked_papers.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "72d9e5079d85fb1a6fc5daadbfc53ec5c5c0c1df3b49dad6a918f8a4823d81f3",
+    "size_bytes": 338
+  },
+  "audio/20_small_language_models/ranks.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d31fb6904f2ad267d1540a64117187b1c09629d33227bdee54fbbb7385901187",
+    "size_bytes": 311
+  },
+  "audio/20_small_language_models/telescopic_scripts/script_10min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "2c3465c3452584c3ed1f978467c962d69fc7de1e7ac3438d4729d0c57541fa5d",
+    "size_bytes": 342
+  },
+  "audio/20_small_language_models/telescopic_scripts/script_20min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "e392411f4a980c47eb5d82a9a3a10c97e55f1e1eca34d3b025d3f7349bcac852",
+    "size_bytes": 343
+  },
+  "audio/20_small_language_models/telescopic_scripts/script_30min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "d669da2e08fe0c4be3d0367be37b0dabba9cbe11e38dd62969e0e8a8b81486d0",
+    "size_bytes": 343
+  },
+  "audio/20_small_language_models/telescopic_scripts/script_40min.json.cdn.json": {
+    "artifact_type": "cdn_sidecar",
+    "sha256": "135100043c306432a593ff276378925ac151f175d6cb02bff6d8c7c881fc7fbb",
+    "size_bytes": 343
+  },
+  "decks/Execute_Presentation_Plan.md": {
+    "artifact_type": "inline",
+    "sha256": "c0bfb3874190ce4c587cff1f494370a2ae0819be718f2ddb842b4da22b8d9a04",
+    "size_bytes": 87449
+  },
+  "decks/Presentation_building_plan.md": {
+    "artifact_type": "inline",
+    "sha256": "f66ac74b694090c7b7d3bf8b411a68108cca25ddfd573465516091032f5afd81",
+    "size_bytes": 106995
+  },
+  "decks/SLIDE_MAPPING.md": {
+    "artifact_type": "inline",
+    "sha256": "889b71f138b5c4ddfb586b14116387c6bf3a8e527013d12f9997c5ae34508793",
+    "size_bytes": 5062
+  },
+  "metadata/CITATION.cff": {
+    "sha256": "5463581519674eb0ac6a17eba5ec027ae8b3f668a43bc4e6aadf56241849a878"
+  },
+  "metadata/croissant.json": {
+    "sha256": "0a6f082922001cde8f2b90bffb1725897c2e54d2305e685552bc8cef4dba85b6"
+  },
+  "metadata/datapackage.json": {
+    "sha256": "a42e4943aebdb367fc63bec362c45c8371abfae34a21fcf0e3ddbaa245633903"
+  },
+  "metadata/dataset_manifest.json": {
+    "sha256": "b33e288bdf8eae1fb088d636b9680d4d315ae6debbcfb9ff6901ffd543bf000f"
+  },
+  "public-repo/CITATION.cff": {
+    "sha256": "3fe58df3b3742ee7218b002f02a30fac6074a47e45c27728724b28901a7770d4"
+  },
+  "public-repo/README.md": {
+    "sha256": "373b441761c259ee8ef3f66600052d0c2952a3471945b53062c78b41fcaf923f"
+  },
+  "public-repo/RELEASE.json": {
+    "sha256": "584e9fbdd37ecb1b666886407dae107d65624e87ae5e562d6841a5d4bda73ceb"
+  },
+  "public-repo/metadata/CITATION.cff": {
+    "sha256": "fdc55063cdf4e188ac381b1849ea45d90afdd8c69503d4fc905282cf3050b510"
+  },
+  "public-repo/metadata/croissant.json": {
+    "sha256": "338a9188f2e8919885099543484988a1eca0fd1ed40f31ede16b406870fa22d0"
+  },
+  "public-repo/metadata/datapackage.json": {
+    "sha256": "c4b0345e4efbb67613117ef4718450c018def511d6d367ef7e22677609cf8521"
+  },
+  "public-repo/metadata/dataset_manifest.json": {
+    "sha256": "00680cb99d84dc354a2469c45f0d716f643ec1cfe1b17722df23558134b0dc2f"
+  },
+  "public-repo/public_repo_manifest.json": {
+    "sha256": "2867e5cd0f14cba6181704db70cde752367a6a43cddac4508908f65bb76bd010"
+  },
+  "public-repo/site/site_manifest.json": {
+    "sha256": "66e880952d059f6491aded46df62f53e9e2fac91db34687fd0db6d5d455d1205"
+  },
+  "site/site_manifest.json": {
+    "sha256": "02db91f0fcab227b987221b2bdf979bffe6f11d6dd33330e48311ecf26f4bed3"
+  }
+}

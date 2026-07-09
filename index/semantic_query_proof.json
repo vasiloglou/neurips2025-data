@@ -1,0 +1,63 @@
+{
+  "browser_index_model": "onnx-community/embeddinggemma-300m-ONNX",
+  "bundle_id": "neurips2025-phase06-proof",
+  "dim": 768,
+  "generated_at": "2026-06-27T04:13:01Z",
+  "parity_cosine_python_vs_browser": 1.0000001192092896,
+  "parity_threshold": 0.95,
+  "query": "slide number mapping for video narration synchronization",
+  "receipt_type": "conference_pipeline.semantic_query_proof",
+  "schema_version": 1,
+  "top_k": [
+    {
+      "chunk_id": "pubchunk:3140f983a5ebf0e18f61ff0a",
+      "score": 0.7210422158241272,
+      "source_path": "decks/SLIDE_MAPPING.md"
+    },
+    {
+      "chunk_id": "pubchunk:845db2579e2ea2a93532a521",
+      "score": 0.6788637042045593,
+      "source_path": "decks/SLIDE_MAPPING.md"
+    },
+    {
+      "chunk_id": "pubchunk:42a0c87820d5f3cea0885693",
+      "score": 0.6559281945228577,
+      "source_path": "decks/SLIDE_MAPPING.md"
+    },
+    {
+      "chunk_id": "pubchunk:cccc6f55092a449109ea019b",
+      "score": 0.6536502838134766,
+      "source_path": "assets/byok-corpus.json"
+    },
+    {
+      "chunk_id": "pubchunk:6796bb7d94df97d35cb73247",
+      "score": 0.6472153663635254,
+      "source_path": "assets/byok-corpus.json"
+    },
+    {
+      "chunk_id": "pubchunk:4427c92bcf12a2b192ac2d71",
+      "score": 0.6181507110595703,
+      "source_path": "assets/byok-corpus.json"
+    },
+    {
+      "chunk_id": "pubchunk:b0c92e8fde13d9d94871ebc5",
+      "score": 0.6156123280525208,
+      "source_path": "decks/Presentation_building_plan.md"
+    },
+    {
+      "chunk_id": "pubchunk:afeb781df7fd45c99d019f9d",
+      "score": 0.6103407740592957,
+      "source_path": "assets/byok-corpus.json"
+    },
+    {
+      "chunk_id": "pubchunk:a18d3ca11d08b871a9630bf4",
+      "score": 0.6102485656738281,
+      "source_path": "decks/Presentation_building_plan.md"
+    },
+    {
+      "chunk_id": "pubchunk:3cb54327367f5264cc66357e",
+      "score": 0.6099914312362671,
+      "source_path": "decks/Presentation_building_plan.md"
+    }
+  ]
+}

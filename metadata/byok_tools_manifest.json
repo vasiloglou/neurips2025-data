@@ -1,0 +1,23 @@
+{
+  "bundle_id": "neurips2025-phase06-proof",
+  "chunk_count": 66,
+  "deep_search_scope": "published-corpus-only",
+  "generated_at": "2026-06-26T15:07:26Z",
+  "key_policy": "in-memory-only",
+  "llm_request_path": "browser-to-user-selected-provider",
+  "maintainer_llm_endpoint": false,
+  "notebooklm_audio_status": "available",
+  "output_checksums": {
+    "assets/byok-corpus.json": "79f739b0c5f0cd0aeab8b1f5097ccc08e52496e31b57332f0b04356848f59c04",
+    "assets/byok-tools.css": "13123bc2bd601d4ba81ca06b6128cf2697004d6f70eda83217471a22313b3d66",
+    "assets/byok-tools.js": "7de0b5cf403ec5e3698dbcf4f4320cc9020b21287e92fc41abcbdc1e03effc88",
+    "metadata/byok_tools_manifest.json": "b109ae9f8603de886c15d37d674789e24d6d4d2fdc7bc654526a2f3dd7eedf1b",
+    "tools.html": "1b3c384e77dfa0afa2a4de66a97ce2a864178778858da5d31437644498c01a59"
+  },
+  "safety_doc": "docs/operations/public-byok-cost-safety.md",
+  "schema_version": "1.0.0",
+  "self_host_status": "available",
+  "source_sha": "e727ccb64144991743c0e47277f1b0aad3305d81",
+  "tooling": "browser-byok",
+  "web_search_enabled": false
+}
