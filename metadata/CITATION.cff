@@ -1,10 +1,9 @@
 cff-version: 1.2.0
-title: "neurips2025 public data release neurips2025-phase06-proof"
+title: "neurips2025 public data release neurips2025-v1.1.0"
 message: "If you use this dataset, please cite this release."
 type: dataset
-date-released: "2026-07-09"
+date-released: "2026-11-21"
 authors:
   - name: "Conference Pipeline Team"
-version: "neurips2025-phase06-proof"
+version: "neurips2025-v1.1.0"
 url: "https://github.com/vasiloglou/neurips2025-data"
-doi: "10.5281/zenodo.21271225"

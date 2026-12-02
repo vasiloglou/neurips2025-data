@@ -1,0 +1,19 @@
+{
+  "bundle_id": "neurips2025-v1.1.0",
+  "close_record": ".planning/milestones/v1.0-NeurIPS-2025-CONTEXT.md",
+  "close_record_sha256": "ac45fe40b92d1af6c2b52da72042d82a0ceb8b8a9470729b380fad0b8cc014d5",
+  "items": [
+    {
+      "artifacts": [],
+      "close_record_lines": [
+        96,
+        106
+      ],
+      "id": "neurips2025-ocr-proof-deferred",
+      "kind": "deferred_proof",
+      "quote": "no comparable committed `storage/transcription-ocr/` evidence packet to promote as v1.8 live three-state OCR proof.",
+      "summary": "The v1.8 three-state slide-OCR proof was deferred for NeurIPS 2025: the workspace holds historical workflow and presentation proof receipts but no comparable transcription-OCR evidence packet, so slide OCR for this conference is not proven live."
+    }
+  ],
+  "source_sha256": "44fdea5a81cb8d26f63a1a1e72b8b07f188b8071accce44e87f9fa476b95f22d"
+}

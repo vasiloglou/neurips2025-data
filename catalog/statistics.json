@@ -1,0 +1,93 @@
+{
+  "corpus_version": {
+    "corpus_records_sha256": "4a907351ff1fa35a47c295d4d2079da3073df5b346b0f961a12a3533321a8112",
+    "label": "neurips2025-corpus-4a907351ff1f"
+  },
+  "d11_note": "Decks, narratives and podcasts were built from the earlier corpus neurips2025-existing-corpus (9,825 papers, including 76 rejected workshop submissions); this release's catalog and statistics use neurips2025-corpus-4a907351ff1f (11,202 papers).",
+  "papers": {
+    "by_track": {
+      "datasets_benchmarks": 591,
+      "main": 5290,
+      "position": 40,
+      "workshop": 5281
+    },
+    "total": 11202
+  },
+  "previous_corpus": {
+    "adapter": "deep_dive_abstracts_txt",
+    "label": "neurips2025-existing-corpus",
+    "papers_total": 9825,
+    "source": "exports/deep-dive/notebooklm/papers_abstracts_part_*.txt"
+  },
+  "talks": {
+    "admitted": 119,
+    "by_kind": {
+      "competition": {
+        "admitted": 11,
+        "display": "Competition",
+        "excluded": 0,
+        "listed": 11
+      },
+      "expo_talk_panel": {
+        "admitted": 16,
+        "display": "Expo talk / panel",
+        "excluded": 1,
+        "listed": 17
+      },
+      "expo_workshop": {
+        "admitted": 11,
+        "display": "Expo workshop",
+        "excluded": 0,
+        "listed": 11
+      },
+      "hinton_award": {
+        "admitted": 0,
+        "display": "Award lecture",
+        "excluded": 1,
+        "listed": 1
+      },
+      "keynote": {
+        "admitted": 5,
+        "display": "Keynote",
+        "excluded": 0,
+        "listed": 5
+      },
+      "oral": {
+        "admitted": 33,
+        "display": "Oral",
+        "excluded": 6,
+        "listed": 39
+      },
+      "test_of_time": {
+        "admitted": 0,
+        "display": "Test of time",
+        "excluded": 1,
+        "listed": 1
+      },
+      "tutorial": {
+        "admitted": 9,
+        "display": "Tutorial",
+        "excluded": 0,
+        "listed": 9
+      },
+      "welcome_remarks": {
+        "admitted": 1,
+        "display": "Welcome remarks",
+        "excluded": 0,
+        "listed": 1
+      },
+      "workshop": {
+        "admitted": 33,
+        "display": "Workshop",
+        "excluded": 1,
+        "listed": 34
+      }
+    },
+    "excluded": {
+      "asr_hallucination": 1,
+      "duplicate_recording": 8,
+      "empty_transcript": 1
+    },
+    "listed": 129
+  }
+}

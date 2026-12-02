@@ -1,0 +1,106 @@
+{
+  "generator": "conference_pipeline.publishing.reader_families",
+  "presentations": [
+    {
+      "id": "01_tools_and_open_source",
+      "presentation_type": "topic-deep-dive",
+      "title": "Tools and Open Source at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "02_genai_architectures",
+      "presentation_type": "topic-deep-dive",
+      "title": "New Architectures in GenAI at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "03_data_preparation",
+      "presentation_type": "topic-deep-dive",
+      "title": "Data Preparation, Cleaning, and Distillation at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "04_data_attribution",
+      "presentation_type": "topic-deep-dive",
+      "title": "Data Attribution at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "05_data_markets",
+      "presentation_type": "topic-deep-dive",
+      "title": "Data Markets at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "06_visual_models",
+      "presentation_type": "topic-deep-dive",
+      "title": "Visual Models at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "07_tabular_models",
+      "presentation_type": "topic-deep-dive",
+      "title": "Tabular and Relational Models at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "08_language_models",
+      "presentation_type": "topic-deep-dive",
+      "title": "Language Models at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "09_genai_in_science",
+      "presentation_type": "topic-deep-dive",
+      "title": "GenAI in Science at NeurIPS 2025: Comprehensive Deep Analysis"
+    },
+    {
+      "id": "10_serendipitous_findings",
+      "presentation_type": "topic-deep-dive",
+      "title": "Serendipitous Findings at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "11_ethical_problems",
+      "presentation_type": "topic-deep-dive",
+      "title": "Ethical Problems at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "12_commercial_applications",
+      "presentation_type": "topic-deep-dive",
+      "title": "Commercial Applications at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "13_industry_insights",
+      "presentation_type": "topic-deep-dive",
+      "title": "Industry Insights at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "14_synthetic_data",
+      "presentation_type": "topic-deep-dive",
+      "title": "Synthetic Data Generation at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "15_whats_happening_at_neurips",
+      "presentation_type": "topic-deep-dive",
+      "title": "What's Happening at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "16_neurips_awards",
+      "presentation_type": "topic-deep-dive",
+      "title": "Awards at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "17_llm_scaling_laws_efficiency",
+      "presentation_type": "topic-deep-dive",
+      "title": "LLM Scaling Laws and Efficiency at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "18_agentic_ai_autonomous_systems",
+      "presentation_type": "topic-deep-dive",
+      "title": "Agentic AI and Autonomous Systems at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "19_notable_quotes",
+      "presentation_type": "topic-deep-dive",
+      "title": "Notable Quotes at NeurIPS 2025: Deep Analysis"
+    },
+    {
+      "id": "20_small_language_models",
+      "presentation_type": "topic-deep-dive",
+      "title": "Small Language Models at NeurIPS 2025: Deep Analysis"
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,24 +1,30 @@
 {
-  "bundle_id": "neurips2025-phase06-proof",
+  "bundle_id": "neurips2025-v1.1.0",
   "cdn_base_url": "https://pub-0c8355dc0a634ac6985680523ed7f40f.r2.dev/conferences/neurips2025",
   "checksum_file": "CHECKSUMS.json",
   "conference": "neurips2025",
-  "export_manifest_sha256": "00006a8fd60bc12856b5d2ff1d2b85f06acd45d0678b69e5a177d6d001c57795",
+  "export_manifest_sha256": "f7569e130332c420ac82bd19c82d784009705cf88fdef97e09407930bea7fab5",
+  "family_licenses": {
+    "presentation_manifest": "MIT",
+    "presentation_markdown": "MIT",
+    "reader_catalog": "CC-BY-4.0",
+    "reader_text": "MIT",
+    "transcripts": "CC-BY-NC-ND-4.0"
+  },
   "hf_dataset_url": "https://huggingface.co/datasets/vasiloglou/neurips2025-data",
   "included_families": [
-    "paper_metadata",
-    "podcasts",
-    "prebuilt_index",
-    "presentations",
-    "topic_narratives",
+    "presentation_manifest",
+    "presentation_markdown",
+    "reader_catalog",
+    "reader_text",
     "transcripts"
   ],
+  "previous_version_doi": "10.5281/zenodo.21271225",
   "public_repo_url": "https://github.com/vasiloglou/neurips2025-data",
   "public_site_url": "https://neurips2025-data.pages.dev",
   "release": {
+    "conference_name": "NeurIPS 2025",
     "source_sha": ""
   },
-  "source_sha": "e727ccb64144991743c0e47277f1b0aad3305d81",
-  "zenodo_doi": "10.5281/zenodo.21271225",
-  "zenodo_record_url": "https://zenodo.org/records/21271225"
+  "source_sha": "7a00e2cb9d7dff1ef57bc624cb5f47dd2d281012"
 }
